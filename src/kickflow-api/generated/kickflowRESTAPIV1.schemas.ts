@@ -1639,6 +1639,11 @@ export interface FormFieldTicketCopySetting {
   mappings: FormFieldTicketCopySettingMappingsItem[]
 }
 
+export type FormFieldDetailSelectableTicketWorkflowsItem = Workflow & {
+  /** カテゴリの配列 */
+  categories: Category[]
+}
+
 /**
  * フォームフィールドの詳細
  */
@@ -1668,9 +1673,9 @@ export type FormFieldDetail = FormField & {
   ticketCopySetting: FormFieldTicketCopySetting | null
   /**
    * チケット型フィールドで選択可能なワークフロー。
-   * 各要素にはauthor / versionAuthor / folder / categoriesは含まれません。
+   * 各要素にはauthor / versionAuthor / folderは含まれません。
    */
-  selectableTicketWorkflows: Workflow[]
+  selectableTicketWorkflows: FormFieldDetailSelectableTicketWorkflowsItem[]
 }
 
 /**
@@ -2026,6 +2031,11 @@ export interface SlipCustomValidation {
   fields: SlipCustomValidationField[]
 }
 
+export type SlipFieldDetailSelectableTicketWorkflowsItem = Workflow & {
+  /** カテゴリの配列 */
+  categories: Category[]
+}
+
 /**
  * 明細フィールドの詳細
  */
@@ -2044,9 +2054,9 @@ export type SlipFieldDetail = SlipField & {
   customValidations: SlipCustomValidation[]
   /**
    * チケット型フィールドで選択可能なワークフロー。
-   * 各要素にはauthor / versionAuthor / folder / categoriesは含まれません。
+   * 各要素にはauthor / versionAuthor / folderは含まれません。
    */
-  selectableTicketWorkflows: Workflow[]
+  selectableTicketWorkflows: SlipFieldDetailSelectableTicketWorkflowsItem[]
 }
 
 /**
@@ -4850,7 +4860,7 @@ export type UpdateTicketBodyInputsItem = {
 }
 
 /**
- * クラウドサイン書類。クラウドサイン連携が許可されていて、かつワークフローでクラウドサイン連携が有効な場合のみ指定してください。クラウドサイン連携が許可されていない場合の扱いは注意4を参照してください。
+ * クラウドサイン書類。クラウドサイン連携が許可されていて、かつワークフローでクラウドサイン連携が有効な場合のみ指定してください。クラウドサイン連携が許可されていない場合の扱いは注意4を、代理申請の依頼ユーザーが指定する場合の扱いは注意5を参照してください。
  */
 export type UpdateTicketBodyCloudSignDocument = {
   /** クラウドサイン書類のID */
@@ -4892,7 +4902,7 @@ export type UpdateTicketBody = {
    * 注意：省略した場合は既存の値が使用されます。
    */
   inputs?: UpdateTicketBodyInputsItem[]
-  /** クラウドサイン書類。クラウドサイン連携が許可されていて、かつワークフローでクラウドサイン連携が有効な場合のみ指定してください。クラウドサイン連携が許可されていない場合の扱いは注意4を参照してください。 */
+  /** クラウドサイン書類。クラウドサイン連携が許可されていて、かつワークフローでクラウドサイン連携が有効な場合のみ指定してください。クラウドサイン連携が許可されていない場合の扱いは注意4を、代理申請の依頼ユーザーが指定する場合の扱いは注意5を参照してください。 */
   cloudSignDocument?: UpdateTicketBodyCloudSignDocument
   /**
    * 承認タイプが「申請者が指名」の経路ステップの承認者を指定する配列。

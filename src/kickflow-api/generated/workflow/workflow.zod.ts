@@ -726,52 +726,56 @@ export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoTicketCopy
 
 export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoTicketCopySettingOneWorkflowOneCategoriesItemNameMax = 100
 
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemCodeRegExp =
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneCodeRegExp =
   new RegExp('^[a-zA-Z0-9_-]+$')
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemPublicTicketDefault = false
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemVisibleToTeamMembersDefault = false
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemAllowEditingOfViewersDefault = true
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemCommentingEnabledDefault = true
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemCommentingRequiredOnApprovalDefault = false
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemCommentingRequiredOnRejectionDefault = false
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemCommentingRequiredOnDenialDefault = false
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneEmailMax = 254
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOnePublicTicketDefault = false
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneVisibleToTeamMembersDefault = false
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneAllowEditingOfViewersDefault = true
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneCommentingEnabledDefault = true
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneCommentingRequiredOnApprovalDefault = false
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneCommentingRequiredOnRejectionDefault = false
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneCommentingRequiredOnDenialDefault = false
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneEmailMax = 254
 
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneCodeMax = 100
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneCodeMax = 100
 
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneFirstNameMax = 255
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneFirstNameMax = 255
 
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneLastNameMax = 255
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneLastNameMax = 255
 
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneFullNameMax = 255
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneFullNameMax = 255
 
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneEmployeeIdMax = 30
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneEmployeeIdMax = 30
 
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneEmailMax = 254
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneEmailMax = 254
 
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneCodeMax = 100
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneCodeMax = 100
 
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneFirstNameMax = 255
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneFirstNameMax = 255
 
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneLastNameMax = 255
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneLastNameMax = 255
 
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneFullNameMax = 255
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneFullNameMax = 255
 
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneEmployeeIdMax = 30
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneEmployeeIdMax = 30
 
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemFolderOneNameMax = 300
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneFolderOneNameMax = 300
 
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemFolderOneCodeMax = 100
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneFolderOneCodeMax = 100
 
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemFolderOneWorkflowsCountMin = 0
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneFolderOneWorkflowsCountMin = 0
 
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemFolderOneRoutesCountMin = 0
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneFolderOneRoutesCountMin = 0
 
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemFolderOnePipelinesCountMin = 0
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneFolderOnePipelinesCountMin = 0
 
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemCategoriesItemCodeMax = 100
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneCategoriesItemCodeMax = 100
 
-export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemCategoriesItemNameMax = 100
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneCategoriesItemNameMax = 100
+
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemTwoCategoriesItemCodeMax = 100
+
+export const getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemTwoCategoriesItemNameMax = 100
 
 export const getWorkflowResponseOneTwoSectionListItemConditionFieldsItemFormFieldOneTitleMax = 300
 
@@ -889,52 +893,56 @@ export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoCustomVali
 
 export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoCustomValidationsItemFieldsItemTeamOneUsersCountMin = 0
 
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemCodeRegExp =
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneCodeRegExp =
   new RegExp('^[a-zA-Z0-9_-]+$')
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemPublicTicketDefault = false
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemVisibleToTeamMembersDefault = false
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemAllowEditingOfViewersDefault = true
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemCommentingEnabledDefault = true
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemCommentingRequiredOnApprovalDefault = false
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemCommentingRequiredOnRejectionDefault = false
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemCommentingRequiredOnDenialDefault = false
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneEmailMax = 254
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOnePublicTicketDefault = false
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneVisibleToTeamMembersDefault = false
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneAllowEditingOfViewersDefault = true
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneCommentingEnabledDefault = true
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneCommentingRequiredOnApprovalDefault = false
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneCommentingRequiredOnRejectionDefault = false
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneCommentingRequiredOnDenialDefault = false
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneEmailMax = 254
 
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneCodeMax = 100
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneCodeMax = 100
 
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneFirstNameMax = 255
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneFirstNameMax = 255
 
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneLastNameMax = 255
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneLastNameMax = 255
 
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneFullNameMax = 255
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneFullNameMax = 255
 
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneEmployeeIdMax = 30
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneEmployeeIdMax = 30
 
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneEmailMax = 254
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneEmailMax = 254
 
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneCodeMax = 100
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneCodeMax = 100
 
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneFirstNameMax = 255
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneFirstNameMax = 255
 
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneLastNameMax = 255
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneLastNameMax = 255
 
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneFullNameMax = 255
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneFullNameMax = 255
 
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneEmployeeIdMax = 30
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneEmployeeIdMax = 30
 
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemFolderOneNameMax = 300
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneFolderOneNameMax = 300
 
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemFolderOneCodeMax = 100
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneFolderOneCodeMax = 100
 
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemFolderOneWorkflowsCountMin = 0
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneFolderOneWorkflowsCountMin = 0
 
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemFolderOneRoutesCountMin = 0
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneFolderOneRoutesCountMin = 0
 
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemFolderOnePipelinesCountMin = 0
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneFolderOnePipelinesCountMin = 0
 
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemCategoriesItemCodeMax = 100
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneCategoriesItemCodeMax = 100
 
-export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemCategoriesItemNameMax = 100
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneCategoriesItemNameMax = 100
+
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemTwoCategoriesItemCodeMax = 100
+
+export const getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemTwoCategoriesItemNameMax = 100
 
 export const getWorkflowResponseOneTwoSectionListItemSectionViewersItemUserOneEmailMax = 254
 
@@ -4274,7 +4282,7 @@ export const GetWorkflowResponse = zod
                                 code: zod
                                   .string()
                                   .regex(
-                                    getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemCodeRegExp,
+                                    getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneCodeRegExp,
                                   )
                                   .describe('コード'),
                                 versionId: zod
@@ -4293,7 +4301,7 @@ export const GetWorkflowResponse = zod
                                 publicTicket: zod
                                   .boolean()
                                   .default(
-                                    getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemPublicTicketDefault,
+                                    getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOnePublicTicketDefault,
                                   )
                                   .describe(
                                     'チケットがテナント全体に共有される場合true',
@@ -4306,7 +4314,7 @@ export const GetWorkflowResponse = zod
                                 visibleToTeamMembers: zod
                                   .boolean()
                                   .default(
-                                    getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemVisibleToTeamMembersDefault,
+                                    getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneVisibleToTeamMembersDefault,
                                   )
                                   .describe(
                                     '申請チームのメンバーが共有ユーザーに追加される場合true',
@@ -4336,7 +4344,7 @@ export const GetWorkflowResponse = zod
                                 allowEditingOfViewers: zod
                                   .boolean()
                                   .default(
-                                    getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemAllowEditingOfViewersDefault,
+                                    getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneAllowEditingOfViewersDefault,
                                   )
                                   .describe(
                                     '共有ユーザーの編集が可能な場合true',
@@ -4344,7 +4352,7 @@ export const GetWorkflowResponse = zod
                                 commentingEnabled: zod
                                   .boolean()
                                   .default(
-                                    getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemCommentingEnabledDefault,
+                                    getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneCommentingEnabledDefault,
                                   )
                                   .describe(
                                     '新規コメント投稿が許可されている場合 true。 false の場合、ワークフロー配下のすべてのチケットで新規コメント投稿が禁止される。',
@@ -4352,7 +4360,7 @@ export const GetWorkflowResponse = zod
                                 commentingRequiredOnApproval: zod
                                   .boolean()
                                   .default(
-                                    getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemCommentingRequiredOnApprovalDefault,
+                                    getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneCommentingRequiredOnApprovalDefault,
                                   )
                                   .describe(
                                     '承認（回覧の確認を含む）時のコメント投稿が必須の場合 true。 true の場合、コメントなしでは承認・確認できない。',
@@ -4360,7 +4368,7 @@ export const GetWorkflowResponse = zod
                                 commentingRequiredOnRejection: zod
                                   .boolean()
                                   .default(
-                                    getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemCommentingRequiredOnRejectionDefault,
+                                    getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneCommentingRequiredOnRejectionDefault,
                                   )
                                   .describe(
                                     '差し戻し時のコメント投稿が必須の場合 true。 true の場合、コメントなしでは差し戻しできない。',
@@ -4368,7 +4376,7 @@ export const GetWorkflowResponse = zod
                                 commentingRequiredOnDenial: zod
                                   .boolean()
                                   .default(
-                                    getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemCommentingRequiredOnDenialDefault,
+                                    getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneCommentingRequiredOnDenialDefault,
                                   )
                                   .describe(
                                     '却下時のコメント投稿が必須の場合 true。 true の場合、コメントなしでは却下できない。',
@@ -4381,37 +4389,37 @@ export const GetWorkflowResponse = zod
                                         email: zod
                                           .email()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneEmailMax,
+                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneEmailMax,
                                           )
                                           .describe('メールアドレス'),
                                         code: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneCodeMax,
+                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneCodeMax,
                                           )
                                           .describe('コード'),
                                         firstName: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneFirstNameMax,
+                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneFirstNameMax,
                                           )
                                           .describe('名'),
                                         lastName: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneLastNameMax,
+                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneLastNameMax,
                                           )
                                           .describe('姓'),
                                         fullName: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneFullNameMax,
+                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneFullNameMax,
                                           )
                                           .describe('フルネーム'),
                                         employeeId: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneEmployeeIdMax,
+                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneEmployeeIdMax,
                                           )
                                           .nullable()
                                           .describe('社員番号'),
@@ -4510,37 +4518,37 @@ export const GetWorkflowResponse = zod
                                         email: zod
                                           .email()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneEmailMax,
+                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneEmailMax,
                                           )
                                           .describe('メールアドレス'),
                                         code: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneCodeMax,
+                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneCodeMax,
                                           )
                                           .describe('コード'),
                                         firstName: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneFirstNameMax,
+                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneFirstNameMax,
                                           )
                                           .describe('名'),
                                         lastName: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneLastNameMax,
+                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneLastNameMax,
                                           )
                                           .describe('姓'),
                                         fullName: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneFullNameMax,
+                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneFullNameMax,
                                           )
                                           .describe('フルネーム'),
                                         employeeId: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneEmployeeIdMax,
+                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneEmployeeIdMax,
                                           )
                                           .nullable()
                                           .describe('社員番号'),
@@ -4637,7 +4645,7 @@ export const GetWorkflowResponse = zod
                                     name: zod
                                       .string()
                                       .max(
-                                        getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemFolderOneNameMax,
+                                        getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneFolderOneNameMax,
                                       )
                                       .describe('名前'),
                                     fullName: zod
@@ -4648,7 +4656,7 @@ export const GetWorkflowResponse = zod
                                     code: zod
                                       .string()
                                       .max(
-                                        getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemFolderOneCodeMax,
+                                        getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneFolderOneCodeMax,
                                       )
                                       .describe('コード'),
                                     description: zod
@@ -4658,19 +4666,19 @@ export const GetWorkflowResponse = zod
                                     workflowsCount: zod
                                       .int()
                                       .min(
-                                        getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemFolderOneWorkflowsCountMin,
+                                        getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneFolderOneWorkflowsCountMin,
                                       )
                                       .describe('フォルダ内のワークフロー数'),
                                     routesCount: zod
                                       .int()
                                       .min(
-                                        getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemFolderOneRoutesCountMin,
+                                        getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneFolderOneRoutesCountMin,
                                       )
                                       .describe('フォルダ内の経路数'),
                                     pipelinesCount: zod
                                       .int()
                                       .min(
-                                        getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemFolderOnePipelinesCountMin,
+                                        getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneFolderOnePipelinesCountMin,
                                       )
                                       .describe('フォルダ内のパイプライン数'),
                                     editable: zod
@@ -4694,13 +4702,13 @@ export const GetWorkflowResponse = zod
                                         code: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemCategoriesItemCodeMax,
+                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneCategoriesItemCodeMax,
                                           )
                                           .describe('コード'),
                                         name: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemCategoriesItemNameMax,
+                                            getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemOneCategoriesItemNameMax,
                                           )
                                           .describe('名前'),
                                         createdAt: zod.iso
@@ -4712,7 +4720,6 @@ export const GetWorkflowResponse = zod
                                       })
                                       .describe('カテゴリ'),
                                   )
-                                  .optional()
                                   .describe('カテゴリの配列'),
                                 availableToEveryone: zod
                                   .boolean()
@@ -4799,10 +4806,41 @@ export const GetWorkflowResponse = zod
                                     'このバージョンを公開できる場合true。チケット経由で取得した場合のみ含まれます。',
                                   ),
                               })
-                              .describe('ワークフロー'),
+                              .describe('ワークフロー')
+                              .and(
+                                zod.object({
+                                  categories: zod
+                                    .array(
+                                      zod
+                                        .object({
+                                          id: zod.uuid().describe('UUID'),
+                                          code: zod
+                                            .string()
+                                            .max(
+                                              getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemTwoCategoriesItemCodeMax,
+                                            )
+                                            .describe('コード'),
+                                          name: zod
+                                            .string()
+                                            .max(
+                                              getWorkflowResponseOneTwoSectionListItemFormFieldsItemTwoSelectableTicketWorkflowsItemTwoCategoriesItemNameMax,
+                                            )
+                                            .describe('名前'),
+                                          createdAt: zod.iso
+                                            .datetime({ offset: true })
+                                            .describe('作成日時'),
+                                          updatedAt: zod.iso
+                                            .datetime({ offset: true })
+                                            .describe('更新日時'),
+                                        })
+                                        .describe('カテゴリ'),
+                                    )
+                                    .describe('カテゴリの配列'),
+                                }),
+                              ),
                           )
                           .describe(
-                            'チケット型フィールドで選択可能なワークフロー。\n各要素にはauthor / versionAuthor / folder / categoriesは含まれません。',
+                            'チケット型フィールドで選択可能なワークフロー。\n各要素にはauthor / versionAuthor / folderは含まれません。',
                           ),
                       }),
                     )
@@ -6276,7 +6314,7 @@ export const GetWorkflowResponse = zod
                                 code: zod
                                   .string()
                                   .regex(
-                                    getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemCodeRegExp,
+                                    getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneCodeRegExp,
                                   )
                                   .describe('コード'),
                                 versionId: zod
@@ -6295,7 +6333,7 @@ export const GetWorkflowResponse = zod
                                 publicTicket: zod
                                   .boolean()
                                   .default(
-                                    getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemPublicTicketDefault,
+                                    getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOnePublicTicketDefault,
                                   )
                                   .describe(
                                     'チケットがテナント全体に共有される場合true',
@@ -6308,7 +6346,7 @@ export const GetWorkflowResponse = zod
                                 visibleToTeamMembers: zod
                                   .boolean()
                                   .default(
-                                    getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemVisibleToTeamMembersDefault,
+                                    getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneVisibleToTeamMembersDefault,
                                   )
                                   .describe(
                                     '申請チームのメンバーが共有ユーザーに追加される場合true',
@@ -6338,7 +6376,7 @@ export const GetWorkflowResponse = zod
                                 allowEditingOfViewers: zod
                                   .boolean()
                                   .default(
-                                    getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemAllowEditingOfViewersDefault,
+                                    getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneAllowEditingOfViewersDefault,
                                   )
                                   .describe(
                                     '共有ユーザーの編集が可能な場合true',
@@ -6346,7 +6384,7 @@ export const GetWorkflowResponse = zod
                                 commentingEnabled: zod
                                   .boolean()
                                   .default(
-                                    getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemCommentingEnabledDefault,
+                                    getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneCommentingEnabledDefault,
                                   )
                                   .describe(
                                     '新規コメント投稿が許可されている場合 true。 false の場合、ワークフロー配下のすべてのチケットで新規コメント投稿が禁止される。',
@@ -6354,7 +6392,7 @@ export const GetWorkflowResponse = zod
                                 commentingRequiredOnApproval: zod
                                   .boolean()
                                   .default(
-                                    getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemCommentingRequiredOnApprovalDefault,
+                                    getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneCommentingRequiredOnApprovalDefault,
                                   )
                                   .describe(
                                     '承認（回覧の確認を含む）時のコメント投稿が必須の場合 true。 true の場合、コメントなしでは承認・確認できない。',
@@ -6362,7 +6400,7 @@ export const GetWorkflowResponse = zod
                                 commentingRequiredOnRejection: zod
                                   .boolean()
                                   .default(
-                                    getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemCommentingRequiredOnRejectionDefault,
+                                    getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneCommentingRequiredOnRejectionDefault,
                                   )
                                   .describe(
                                     '差し戻し時のコメント投稿が必須の場合 true。 true の場合、コメントなしでは差し戻しできない。',
@@ -6370,7 +6408,7 @@ export const GetWorkflowResponse = zod
                                 commentingRequiredOnDenial: zod
                                   .boolean()
                                   .default(
-                                    getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemCommentingRequiredOnDenialDefault,
+                                    getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneCommentingRequiredOnDenialDefault,
                                   )
                                   .describe(
                                     '却下時のコメント投稿が必須の場合 true。 true の場合、コメントなしでは却下できない。',
@@ -6383,37 +6421,37 @@ export const GetWorkflowResponse = zod
                                         email: zod
                                           .email()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneEmailMax,
+                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneEmailMax,
                                           )
                                           .describe('メールアドレス'),
                                         code: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneCodeMax,
+                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneCodeMax,
                                           )
                                           .describe('コード'),
                                         firstName: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneFirstNameMax,
+                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneFirstNameMax,
                                           )
                                           .describe('名'),
                                         lastName: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneLastNameMax,
+                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneLastNameMax,
                                           )
                                           .describe('姓'),
                                         fullName: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneFullNameMax,
+                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneFullNameMax,
                                           )
                                           .describe('フルネーム'),
                                         employeeId: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemAuthorOneEmployeeIdMax,
+                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneAuthorOneEmployeeIdMax,
                                           )
                                           .nullable()
                                           .describe('社員番号'),
@@ -6512,37 +6550,37 @@ export const GetWorkflowResponse = zod
                                         email: zod
                                           .email()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneEmailMax,
+                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneEmailMax,
                                           )
                                           .describe('メールアドレス'),
                                         code: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneCodeMax,
+                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneCodeMax,
                                           )
                                           .describe('コード'),
                                         firstName: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneFirstNameMax,
+                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneFirstNameMax,
                                           )
                                           .describe('名'),
                                         lastName: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneLastNameMax,
+                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneLastNameMax,
                                           )
                                           .describe('姓'),
                                         fullName: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneFullNameMax,
+                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneFullNameMax,
                                           )
                                           .describe('フルネーム'),
                                         employeeId: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemVersionAuthorOneEmployeeIdMax,
+                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneVersionAuthorOneEmployeeIdMax,
                                           )
                                           .nullable()
                                           .describe('社員番号'),
@@ -6639,7 +6677,7 @@ export const GetWorkflowResponse = zod
                                     name: zod
                                       .string()
                                       .max(
-                                        getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemFolderOneNameMax,
+                                        getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneFolderOneNameMax,
                                       )
                                       .describe('名前'),
                                     fullName: zod
@@ -6650,7 +6688,7 @@ export const GetWorkflowResponse = zod
                                     code: zod
                                       .string()
                                       .max(
-                                        getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemFolderOneCodeMax,
+                                        getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneFolderOneCodeMax,
                                       )
                                       .describe('コード'),
                                     description: zod
@@ -6660,19 +6698,19 @@ export const GetWorkflowResponse = zod
                                     workflowsCount: zod
                                       .int()
                                       .min(
-                                        getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemFolderOneWorkflowsCountMin,
+                                        getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneFolderOneWorkflowsCountMin,
                                       )
                                       .describe('フォルダ内のワークフロー数'),
                                     routesCount: zod
                                       .int()
                                       .min(
-                                        getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemFolderOneRoutesCountMin,
+                                        getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneFolderOneRoutesCountMin,
                                       )
                                       .describe('フォルダ内の経路数'),
                                     pipelinesCount: zod
                                       .int()
                                       .min(
-                                        getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemFolderOnePipelinesCountMin,
+                                        getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneFolderOnePipelinesCountMin,
                                       )
                                       .describe('フォルダ内のパイプライン数'),
                                     editable: zod
@@ -6696,13 +6734,13 @@ export const GetWorkflowResponse = zod
                                         code: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemCategoriesItemCodeMax,
+                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneCategoriesItemCodeMax,
                                           )
                                           .describe('コード'),
                                         name: zod
                                           .string()
                                           .max(
-                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemCategoriesItemNameMax,
+                                            getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemOneCategoriesItemNameMax,
                                           )
                                           .describe('名前'),
                                         createdAt: zod.iso
@@ -6714,7 +6752,6 @@ export const GetWorkflowResponse = zod
                                       })
                                       .describe('カテゴリ'),
                                   )
-                                  .optional()
                                   .describe('カテゴリの配列'),
                                 availableToEveryone: zod
                                   .boolean()
@@ -6801,10 +6838,41 @@ export const GetWorkflowResponse = zod
                                     'このバージョンを公開できる場合true。チケット経由で取得した場合のみ含まれます。',
                                   ),
                               })
-                              .describe('ワークフロー'),
+                              .describe('ワークフロー')
+                              .and(
+                                zod.object({
+                                  categories: zod
+                                    .array(
+                                      zod
+                                        .object({
+                                          id: zod.uuid().describe('UUID'),
+                                          code: zod
+                                            .string()
+                                            .max(
+                                              getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemTwoCategoriesItemCodeMax,
+                                            )
+                                            .describe('コード'),
+                                          name: zod
+                                            .string()
+                                            .max(
+                                              getWorkflowResponseOneTwoSectionListItemSlipFieldsItemTwoSelectableTicketWorkflowsItemTwoCategoriesItemNameMax,
+                                            )
+                                            .describe('名前'),
+                                          createdAt: zod.iso
+                                            .datetime({ offset: true })
+                                            .describe('作成日時'),
+                                          updatedAt: zod.iso
+                                            .datetime({ offset: true })
+                                            .describe('更新日時'),
+                                        })
+                                        .describe('カテゴリ'),
+                                    )
+                                    .describe('カテゴリの配列'),
+                                }),
+                              ),
                           )
                           .describe(
-                            'チケット型フィールドで選択可能なワークフロー。\n各要素にはauthor / versionAuthor / folder / categoriesは含まれません。',
+                            'チケット型フィールドで選択可能なワークフロー。\n各要素にはauthor / versionAuthor / folderは含まれません。',
                           ),
                       }),
                     )
