@@ -1149,6 +1149,8 @@ export const getKickflowRESTAPIV1 = () => {
    * 注意3: inputsおよびslipItemsは、指定した場合にフォーム全体を置き換えます。指定するときは更新対象のフォームに含まれる値をすべて送信してください。フォームの一部のフィールドや明細のみを差分更新したい場合は、`PATCH /tickets/{ticketId}/form`（updateTicketForm）を使用してください。
    *
    * 注意4: クラウドサイン連携が許可されていない場合、クラウドサイン書類が添付されていない下書き・差し戻しのチケットにcloudSignDocumentを指定したとき、および添付済みの書類と異なる書類を指定したときは、403 Forbidden（feature_disabled）を返します。添付済みの書類と同じ書類（idが同じ）の指定は403を返さず、許可している場合と同じように受け付けます。処理中のチケットではcloudSignDocumentは従来どおり無視されます（注意2を参照）。
+   *
+   * 注意5: 代理申請の依頼ユーザーは、cloudSignDocumentで書類を新しく指定できません。書類が添付されていないチケットへの指定は、403 Forbidden（user_not_assigned）を返します。添付済みの書類と異なる書類の指定も同じです。添付済みの書類と同じ書類（idが同じ）の指定は、この制限の対象外です。このとき、titleとsandboxの指定は反映せず、添付済みの書類をそのまま残します。クラウドサイン連携が許可されていない場合は、注意4の判定が先に行われ、403 Forbidden（feature_disabled）を返します。
    * @summary チケットを更新
    */
   const updateTicket = (
