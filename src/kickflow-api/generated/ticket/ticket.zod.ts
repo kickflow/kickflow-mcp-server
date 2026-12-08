@@ -11,8 +11,10 @@ import * as zod from 'zod'
  * @summary チケット一覧を取得
  */
 export const listTicketsQueryPageDefault = 1
+export const listTicketsQueryPageMin = 1
 
 export const listTicketsQueryPerPageDefault = 25
+export const listTicketsQueryPerPageMin = 1
 export const listTicketsQueryPerPageMax = 100
 
 export const listTicketsQuerySortByRegExp = new RegExp(
@@ -25,12 +27,12 @@ export const listTicketsQueryStepTitleMax = 300
 export const ListTicketsQueryParams = zod.object({
   page: zod
     .int()
-    .min(1)
+    .min(listTicketsQueryPageMin)
     .default(listTicketsQueryPageDefault)
     .describe('ページ'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listTicketsQueryPerPageMin)
     .max(listTicketsQueryPerPageMax)
     .default(listTicketsQueryPerPageDefault)
     .describe('1ページあたりの件数'),
@@ -85229,8 +85231,10 @@ export const CreateTicketResponse = zod
  * @summary 承認リクエスト一覧を取得
  */
 export const listTasksQueryPageDefault = 1
+export const listTasksQueryPageMin = 1
 
 export const listTasksQueryPerPageDefault = 25
+export const listTasksQueryPerPageMin = 1
 export const listTasksQueryPerPageMax = 100
 
 export const listTasksQuerySortByRegExp = new RegExp(
@@ -85241,10 +85245,14 @@ export const listTasksQueryAuthorTeamFullNameMax = 300
 export const listTasksQueryStepTitleMax = 300
 
 export const ListTasksQueryParams = zod.object({
-  page: zod.int().min(1).default(listTasksQueryPageDefault).describe('ページ'),
+  page: zod
+    .int()
+    .min(listTasksQueryPageMin)
+    .default(listTasksQueryPageDefault)
+    .describe('ページ'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listTasksQueryPerPageMin)
     .max(listTasksQueryPerPageMax)
     .default(listTasksQueryPerPageDefault)
     .describe('1ページあたりの件数'),
@@ -236982,13 +236990,19 @@ export const UpdateTicketFormParams = zod.object({
   ticketId: zod.uuid().describe('チケットのUUID'),
 })
 
+export const updateTicketFormBodyOneInputsMin = 1
+
+export const updateTicketFormBodyTwoSlipItemsMin = 1
+
 export const UpdateTicketFormBody = zod
   .union([
     zod.object({
-      inputs: zod.array().min(1),
+      inputs: zod.array(zod.unknown()).min(updateTicketFormBodyOneInputsMin),
     }),
     zod.object({
-      slipItems: zod.array().min(1),
+      slipItems: zod
+        .array(zod.unknown())
+        .min(updateTicketFormBodyTwoSlipItemsMin),
     }),
   ])
   .and(
@@ -637354,19 +637368,21 @@ export const ListTicketLinksParams = zod.object({
 })
 
 export const listTicketLinksQueryPageDefault = 1
+export const listTicketLinksQueryPageMin = 1
 
 export const listTicketLinksQueryPerPageDefault = 25
+export const listTicketLinksQueryPerPageMin = 1
 export const listTicketLinksQueryPerPageMax = 100
 
 export const ListTicketLinksQueryParams = zod.object({
   page: zod
     .int()
-    .min(1)
+    .min(listTicketLinksQueryPageMin)
     .default(listTicketLinksQueryPageDefault)
     .describe('ページ'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listTicketLinksQueryPerPageMin)
     .max(listTicketLinksQueryPerPageMax)
     .default(listTicketLinksQueryPerPageDefault)
     .describe('1ページあたりの件数'),
@@ -645855,8 +645871,10 @@ export const ListViewersParams = zod.object({
 })
 
 export const listViewersQueryPageDefault = 1
+export const listViewersQueryPageMin = 1
 
 export const listViewersQueryPerPageDefault = 25
+export const listViewersQueryPerPageMin = 1
 export const listViewersQueryPerPageMax = 100
 
 export const listViewersQuerySortByRegExp = new RegExp(
@@ -645866,12 +645884,12 @@ export const listViewersQuerySortByRegExp = new RegExp(
 export const ListViewersQueryParams = zod.object({
   page: zod
     .int()
-    .min(1)
+    .min(listViewersQueryPageMin)
     .default(listViewersQueryPageDefault)
     .describe('ページ'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listViewersQueryPerPageMin)
     .max(listViewersQueryPerPageMax)
     .default(listViewersQueryPerPageDefault)
     .describe('1ページあたりの件数'),

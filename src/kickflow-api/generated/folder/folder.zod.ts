@@ -5,8 +5,10 @@ import * as zod from 'zod'
  * @summary フォルダの一覧を取得
  */
 export const listFoldersQueryPageDefault = 1
+export const listFoldersQueryPageMin = 1
 
 export const listFoldersQueryPerPageDefault = 25
+export const listFoldersQueryPerPageMin = 1
 export const listFoldersQueryPerPageMax = 100
 
 export const listFoldersQuerySortByRegExp = new RegExp(
@@ -16,12 +18,12 @@ export const listFoldersQuerySortByRegExp = new RegExp(
 export const ListFoldersQueryParams = zod.object({
   page: zod
     .int()
-    .min(1)
+    .min(listFoldersQueryPageMin)
     .default(listFoldersQueryPageDefault)
     .describe('ページ'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listFoldersQueryPerPageMin)
     .max(listFoldersQueryPerPageMax)
     .default(listFoldersQueryPerPageDefault)
     .describe('1ページあたりの件数'),

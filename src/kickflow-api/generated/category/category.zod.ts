@@ -5,8 +5,10 @@ import * as zod from 'zod'
  * @summary カテゴリの一覧を取得
  */
 export const listCategoriesQueryPageDefault = 1
+export const listCategoriesQueryPageMin = 1
 
 export const listCategoriesQueryPerPageDefault = 25
+export const listCategoriesQueryPerPageMin = 1
 export const listCategoriesQueryPerPageMax = 100
 
 export const listCategoriesQuerySortByRegExp = new RegExp(
@@ -16,12 +18,12 @@ export const listCategoriesQuerySortByRegExp = new RegExp(
 export const ListCategoriesQueryParams = zod.object({
   page: zod
     .int()
-    .min(1)
+    .min(listCategoriesQueryPageMin)
     .default(listCategoriesQueryPageDefault)
     .describe('ページ'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listCategoriesQueryPerPageMin)
     .max(listCategoriesQueryPerPageMax)
     .default(listCategoriesQueryPerPageDefault)
     .describe('1ページあたりの件数'),

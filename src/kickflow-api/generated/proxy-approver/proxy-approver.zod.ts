@@ -7,19 +7,21 @@ import * as zod from 'zod'
  * @summary 代理承認一覧を取得
  */
 export const listProxyApproversQueryPageDefault = 1
+export const listProxyApproversQueryPageMin = 1
 
 export const listProxyApproversQueryPerPageDefault = 25
+export const listProxyApproversQueryPerPageMin = 1
 export const listProxyApproversQueryPerPageMax = 100
 
 export const ListProxyApproversQueryParams = zod.object({
   page: zod
     .int()
-    .min(1)
+    .min(listProxyApproversQueryPageMin)
     .default(listProxyApproversQueryPageDefault)
     .describe('ページ'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listProxyApproversQueryPerPageMin)
     .max(listProxyApproversQueryPerPageMax)
     .default(listProxyApproversQueryPerPageDefault)
     .describe('1ページあたりの件数'),

@@ -7,8 +7,10 @@ import * as zod from 'zod'
  * @summary 監査ログ一覧を取得
  */
 export const listAuditLogsQueryPageDefault = 1
+export const listAuditLogsQueryPageMin = 1
 
 export const listAuditLogsQueryPerPageDefault = 25
+export const listAuditLogsQueryPerPageMin = 1
 export const listAuditLogsQueryPerPageMax = 100
 
 export const listAuditLogsQuerySortByRegExp = new RegExp(
@@ -18,12 +20,12 @@ export const listAuditLogsQuerySortByRegExp = new RegExp(
 export const ListAuditLogsQueryParams = zod.object({
   page: zod
     .int()
-    .min(1)
+    .min(listAuditLogsQueryPageMin)
     .default(listAuditLogsQueryPageDefault)
     .describe('ページ'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listAuditLogsQueryPerPageMin)
     .max(listAuditLogsQueryPerPageMax)
     .default(listAuditLogsQueryPerPageDefault)
     .describe('1ページあたりの件数'),

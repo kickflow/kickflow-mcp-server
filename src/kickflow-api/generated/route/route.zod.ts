@@ -5,8 +5,10 @@ import * as zod from 'zod'
  * @summary 経路一覧を取得
  */
 export const listRoutesQueryPageDefault = 1
+export const listRoutesQueryPageMin = 1
 
 export const listRoutesQueryPerPageDefault = 25
+export const listRoutesQueryPerPageMin = 1
 export const listRoutesQueryPerPageMax = 100
 
 export const listRoutesQuerySortByRegExp = new RegExp(
@@ -16,12 +18,12 @@ export const listRoutesQuerySortByRegExp = new RegExp(
 export const ListRoutesQueryParams = zod.object({
   page: zod
     .int()
-    .min(1)
+    .min(listRoutesQueryPageMin)
     .default(listRoutesQueryPageDefault)
     .describe('ページ。1が最初のページ。'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listRoutesQueryPerPageMin)
     .max(listRoutesQueryPerPageMax)
     .default(listRoutesQueryPerPageDefault)
     .describe('1ページあたりの件数'),
