@@ -7,8 +7,10 @@ import * as zod from 'zod'
  * @summary 汎用マスタの一覧を取得
  */
 export const listGeneralMastersQueryPageDefault = 1
+export const listGeneralMastersQueryPageMin = 1
 
 export const listGeneralMastersQueryPerPageDefault = 25
+export const listGeneralMastersQueryPerPageMin = 1
 export const listGeneralMastersQueryPerPageMax = 100
 
 export const listGeneralMastersQuerySortByRegExp = new RegExp(
@@ -18,12 +20,12 @@ export const listGeneralMastersQuerySortByRegExp = new RegExp(
 export const ListGeneralMastersQueryParams = zod.object({
   page: zod
     .int()
-    .min(1)
+    .min(listGeneralMastersQueryPageMin)
     .default(listGeneralMastersQueryPageDefault)
     .describe('ページ'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listGeneralMastersQueryPerPageMin)
     .max(listGeneralMastersQueryPerPageMax)
     .default(listGeneralMastersQueryPerPageDefault)
     .describe('1ページあたりの件数'),
@@ -539,8 +541,10 @@ export const ListGeneralMasterItemsParams = zod.object({
 })
 
 export const listGeneralMasterItemsQueryPageDefault = 1
+export const listGeneralMasterItemsQueryPageMin = 1
 
 export const listGeneralMasterItemsQueryPerPageDefault = 25
+export const listGeneralMasterItemsQueryPerPageMin = 1
 export const listGeneralMasterItemsQueryPerPageMax = 100
 
 export const listGeneralMasterItemsQuerySortByRegExp = new RegExp(
@@ -550,12 +554,12 @@ export const listGeneralMasterItemsQuerySortByRegExp = new RegExp(
 export const ListGeneralMasterItemsQueryParams = zod.object({
   page: zod
     .int()
-    .min(1)
+    .min(listGeneralMasterItemsQueryPageMin)
     .default(listGeneralMasterItemsQueryPageDefault)
     .describe('ページ'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listGeneralMasterItemsQueryPerPageMin)
     .max(listGeneralMasterItemsQueryPerPageMax)
     .default(listGeneralMasterItemsQueryPerPageDefault)
     .describe('1ページあたりの件数'),

@@ -153,8 +153,10 @@ export const GetCurrentUserResponse = zod
  * @summary ユーザー一覧を取得
  */
 export const listUsersQueryPageDefault = 1
+export const listUsersQueryPageMin = 1
 
 export const listUsersQueryPerPageDefault = 25
+export const listUsersQueryPerPageMin = 1
 export const listUsersQueryPerPageMax = 100
 
 export const listUsersQuerySortByRegExp = new RegExp(
@@ -162,10 +164,14 @@ export const listUsersQuerySortByRegExp = new RegExp(
 )
 
 export const ListUsersQueryParams = zod.object({
-  page: zod.int().min(1).default(listUsersQueryPageDefault).describe('ページ'),
+  page: zod
+    .int()
+    .min(listUsersQueryPageMin)
+    .default(listUsersQueryPageDefault)
+    .describe('ページ'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listUsersQueryPerPageMin)
     .max(listUsersQueryPerPageMax)
     .default(listUsersQueryPerPageDefault)
     .describe('1ページあたりの件数'),
@@ -1659,19 +1665,21 @@ export const ListUserTeamsParams = zod.object({
 })
 
 export const listUserTeamsQueryPageDefault = 1
+export const listUserTeamsQueryPageMin = 1
 
 export const listUserTeamsQueryPerPageDefault = 25
+export const listUserTeamsQueryPerPageMin = 1
 export const listUserTeamsQueryPerPageMax = 100
 
 export const ListUserTeamsQueryParams = zod.object({
   page: zod
     .int()
-    .min(1)
+    .min(listUserTeamsQueryPageMin)
     .default(listUserTeamsQueryPageDefault)
     .describe('ページ'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listUserTeamsQueryPerPageMin)
     .max(listUserTeamsQueryPerPageMax)
     .default(listUserTeamsQueryPerPageDefault)
     .describe('1ページあたりの件数'),
@@ -1729,19 +1737,21 @@ export const ListUserRolesParams = zod.object({
 })
 
 export const listUserRolesQueryPageDefault = 1
+export const listUserRolesQueryPageMin = 1
 
 export const listUserRolesQueryPerPageDefault = 25
+export const listUserRolesQueryPerPageMin = 1
 export const listUserRolesQueryPerPageMax = 100
 
 export const ListUserRolesQueryParams = zod.object({
   page: zod
     .int()
-    .min(1)
+    .min(listUserRolesQueryPageMin)
     .default(listUserRolesQueryPageDefault)
     .describe('ページ'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listUserRolesQueryPerPageMin)
     .max(listUserRolesQueryPerPageMax)
     .default(listUserRolesQueryPerPageDefault)
     .describe('1ページあたりの件数'),

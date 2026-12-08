@@ -5,8 +5,10 @@ import * as zod from 'zod'
  * @summary ワークフロー一覧を取得
  */
 export const listWorkflowsQueryPageDefault = 1
+export const listWorkflowsQueryPageMin = 1
 
 export const listWorkflowsQueryPerPageDefault = 25
+export const listWorkflowsQueryPerPageMin = 1
 export const listWorkflowsQueryPerPageMax = 100
 
 export const listWorkflowsQuerySortByRegExp = new RegExp(
@@ -16,12 +18,12 @@ export const listWorkflowsQuerySortByRegExp = new RegExp(
 export const ListWorkflowsQueryParams = zod.object({
   page: zod
     .int()
-    .min(1)
+    .min(listWorkflowsQueryPageMin)
     .default(listWorkflowsQueryPageDefault)
     .describe('ページ。1が最初のページ。'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listWorkflowsQueryPerPageMin)
     .max(listWorkflowsQueryPerPageMax)
     .default(listWorkflowsQueryPerPageDefault)
     .describe('1ページあたりの件数'),

@@ -9,8 +9,10 @@ export const ListCommentsParams = zod.object({
 })
 
 export const listCommentsQueryPageDefault = 1
+export const listCommentsQueryPageMin = 1
 
 export const listCommentsQueryPerPageDefault = 25
+export const listCommentsQueryPerPageMin = 1
 export const listCommentsQueryPerPageMax = 100
 
 export const listCommentsQuerySortByRegExp = new RegExp(
@@ -20,12 +22,12 @@ export const listCommentsQuerySortByRegExp = new RegExp(
 export const ListCommentsQueryParams = zod.object({
   page: zod
     .int()
-    .min(1)
+    .min(listCommentsQueryPageMin)
     .default(listCommentsQueryPageDefault)
     .describe('ページ'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listCommentsQueryPerPageMin)
     .max(listCommentsQueryPerPageMax)
     .default(listCommentsQueryPerPageDefault)
     .describe('1ページあたりの件数'),

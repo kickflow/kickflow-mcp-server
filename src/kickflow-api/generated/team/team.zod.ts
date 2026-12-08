@@ -13,16 +13,22 @@ export const ListTeamsParams = zod.object({
 })
 
 export const listTeamsQueryPageDefault = 1
+export const listTeamsQueryPageMin = 1
 
 export const listTeamsQueryPerPageDefault = 25
+export const listTeamsQueryPerPageMin = 1
 export const listTeamsQueryPerPageMax = 100
 
 export const ListTeamsQueryParams = zod.object({
   parentId: zod.string().optional().describe('親チームのUUID'),
-  page: zod.int().min(1).default(listTeamsQueryPageDefault).describe('ページ'),
+  page: zod
+    .int()
+    .min(listTeamsQueryPageMin)
+    .default(listTeamsQueryPageDefault)
+    .describe('ページ'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listTeamsQueryPerPageMin)
     .max(listTeamsQueryPerPageMax)
     .default(listTeamsQueryPerPageDefault)
     .describe('1ページあたりの件数'),
@@ -120,6 +126,8 @@ export const createTeamResponseTwoUsersItemOneGradesItemLevelMax = 255
 export const createTeamResponseTwoUsersItemOneGradesItemCodeMax = 100
 
 export const createTeamResponseTwoUsersItemOneGradesItemIsDefaultDefault = false
+export const createTeamResponseTwoUsersItemOneGradesMin = 1
+
 export const createTeamResponseTwoUsersItemTwoEmailMax = 254
 
 export const createTeamResponseTwoUsersItemTwoCodeMax = 100
@@ -265,7 +273,7 @@ export const CreateTeamResponse = zod
                     })
                     .describe('役職'),
                 )
-                .min(1)
+                .min(createTeamResponseTwoUsersItemOneGradesMin)
                 .describe('役職'),
               leader: zod.boolean().describe('上長かどうか'),
             })
@@ -423,6 +431,8 @@ export const getTeamResponseTwoUsersItemOneGradesItemLevelMax = 255
 export const getTeamResponseTwoUsersItemOneGradesItemCodeMax = 100
 
 export const getTeamResponseTwoUsersItemOneGradesItemIsDefaultDefault = false
+export const getTeamResponseTwoUsersItemOneGradesMin = 1
+
 export const getTeamResponseTwoUsersItemTwoEmailMax = 254
 
 export const getTeamResponseTwoUsersItemTwoCodeMax = 100
@@ -564,7 +574,7 @@ export const GetTeamResponse = zod
                     })
                     .describe('役職'),
                 )
-                .min(1)
+                .min(getTeamResponseTwoUsersItemOneGradesMin)
                 .describe('役職'),
               leader: zod.boolean().describe('上長かどうか'),
             })
@@ -737,6 +747,8 @@ export const updateTeamResponseTwoUsersItemOneGradesItemLevelMax = 255
 export const updateTeamResponseTwoUsersItemOneGradesItemCodeMax = 100
 
 export const updateTeamResponseTwoUsersItemOneGradesItemIsDefaultDefault = false
+export const updateTeamResponseTwoUsersItemOneGradesMin = 1
+
 export const updateTeamResponseTwoUsersItemTwoEmailMax = 254
 
 export const updateTeamResponseTwoUsersItemTwoCodeMax = 100
@@ -882,7 +894,7 @@ export const UpdateTeamResponse = zod
                     })
                     .describe('役職'),
                 )
-                .min(1)
+                .min(updateTeamResponseTwoUsersItemOneGradesMin)
                 .describe('役職'),
               leader: zod.boolean().describe('上長かどうか'),
             })
@@ -1022,19 +1034,21 @@ export const ListTeamMembersParams = zod.object({
 })
 
 export const listTeamMembersQueryPageDefault = 1
+export const listTeamMembersQueryPageMin = 1
 
 export const listTeamMembersQueryPerPageDefault = 25
+export const listTeamMembersQueryPerPageMin = 1
 export const listTeamMembersQueryPerPageMax = 100
 
 export const ListTeamMembersQueryParams = zod.object({
   page: zod
     .int()
-    .min(1)
+    .min(listTeamMembersQueryPageMin)
     .default(listTeamMembersQueryPageDefault)
     .describe('ページ。1が先頭のページ。'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listTeamMembersQueryPerPageMin)
     .max(listTeamMembersQueryPerPageMax)
     .default(listTeamMembersQueryPerPageDefault)
     .describe('1ページあたりの件数'),
@@ -1048,6 +1062,8 @@ export const listTeamMembersResponseOneGradesItemLevelMax = 255
 export const listTeamMembersResponseOneGradesItemCodeMax = 100
 
 export const listTeamMembersResponseOneGradesItemIsDefaultDefault = false
+export const listTeamMembersResponseOneGradesMin = 1
+
 export const listTeamMembersResponseTwoEmailMax = 254
 
 export const listTeamMembersResponseTwoCodeMax = 100
@@ -1090,7 +1106,7 @@ export const ListTeamMembersResponseItem = zod
           })
           .describe('役職'),
       )
-      .min(1)
+      .min(listTeamMembersResponseOneGradesMin)
       .describe('役職'),
     leader: zod.boolean().describe('上長かどうか'),
   })
@@ -1206,6 +1222,9 @@ export const CreateTeamMembersParams = zod.object({
   teamId: zod.string().describe('チームのUUIDまたはコード'),
 })
 
+export const createTeamMembersBodyUsersItemGradeIdsMin = 1
+
+export const createTeamMembersBodyUsersMin = 1
 export const createTeamMembersBodyUsersMax = 10
 
 export const CreateTeamMembersBody = zod.object({
@@ -1216,12 +1235,12 @@ export const CreateTeamMembersBody = zod.object({
         leader: zod.boolean().describe('上長の場合、true'),
         gradeIds: zod
           .array(zod.uuid())
-          .min(1)
+          .min(createTeamMembersBodyUsersItemGradeIdsMin)
           .optional()
           .describe('役職のUUID'),
       }),
     )
-    .min(1)
+    .min(createTeamMembersBodyUsersMin)
     .max(createTeamMembersBodyUsersMax)
     .describe('メンバーに追加したいユーザー情報の配列'),
 })
@@ -1241,12 +1260,13 @@ export const DeleteTeamMembersParams = zod.object({
   teamId: zod.string().describe('チームのUUIDまたはコード'),
 })
 
+export const deleteTeamMembersBodyUserIdsMin = 1
 export const deleteTeamMembersBodyUserIdsMax = 10
 
 export const DeleteTeamMembersBody = zod.object({
   userIds: zod
     .array(zod.uuid())
-    .min(1)
+    .min(deleteTeamMembersBodyUserIdsMin)
     .max(deleteTeamMembersBodyUserIdsMax)
     .describe('ユーザーのUUIDの配列'),
 })
@@ -1267,9 +1287,14 @@ export const UpdateTeamMemberParams = zod.object({
   userId: zod.string().describe('ユーザーのUUIDまたはコード'),
 })
 
+export const updateTeamMemberBodyGradeIdsMin = 1
+
 export const UpdateTeamMemberBody = zod.object({
   leader: zod.boolean().describe('上長の場合、true'),
-  gradeIds: zod.array(zod.uuid()).min(1).describe('役職のUUID'),
+  gradeIds: zod
+    .array(zod.uuid())
+    .min(updateTeamMemberBodyGradeIdsMin)
+    .describe('役職のUUID'),
 })
 
 export const UpdateTeamMemberResponse = zod.unknown()

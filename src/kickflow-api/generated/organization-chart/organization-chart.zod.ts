@@ -10,8 +10,10 @@ import * as zod from 'zod'
  * @summary 組織図の一覧を取得
  */
 export const listOrganizationChartsQueryPageDefault = 1
+export const listOrganizationChartsQueryPageMin = 1
 
 export const listOrganizationChartsQueryPerPageDefault = 25
+export const listOrganizationChartsQueryPerPageMin = 1
 export const listOrganizationChartsQueryPerPageMax = 100
 
 export const listOrganizationChartsQuerySortByRegExp = new RegExp(
@@ -21,12 +23,12 @@ export const listOrganizationChartsQuerySortByRegExp = new RegExp(
 export const ListOrganizationChartsQueryParams = zod.object({
   page: zod
     .int()
-    .min(1)
+    .min(listOrganizationChartsQueryPageMin)
     .default(listOrganizationChartsQueryPageDefault)
     .describe('ページ'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listOrganizationChartsQueryPerPageMin)
     .max(listOrganizationChartsQueryPerPageMax)
     .default(listOrganizationChartsQueryPerPageDefault)
     .describe('1ページあたりの件数'),
