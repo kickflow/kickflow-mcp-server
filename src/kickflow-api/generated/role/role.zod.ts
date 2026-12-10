@@ -7,8 +7,10 @@ import * as zod from 'zod'
  * @summary 管理者ロールの一覧を取得
  */
 export const listRolesQueryPageDefault = 1
+export const listRolesQueryPageMin = 1
 
 export const listRolesQueryPerPageDefault = 25
+export const listRolesQueryPerPageMin = 1
 export const listRolesQueryPerPageMax = 100
 
 export const listRolesQuerySortByRegExp = new RegExp(
@@ -16,10 +18,14 @@ export const listRolesQuerySortByRegExp = new RegExp(
 )
 
 export const ListRolesQueryParams = zod.object({
-  page: zod.int().min(1).default(listRolesQueryPageDefault).describe('ページ'),
+  page: zod
+    .int()
+    .min(listRolesQueryPageMin)
+    .default(listRolesQueryPageDefault)
+    .describe('ページ'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listRolesQueryPerPageMin)
     .max(listRolesQueryPerPageMax)
     .default(listRolesQueryPerPageDefault)
     .describe('1ページあたりの件数'),
@@ -1108,12 +1114,13 @@ export const CreateRoleMembersParams = zod.object({
   roleId: zod.uuid().describe('管理者ロールのUUID'),
 })
 
+export const createRoleMembersBodyUserIdsMin = 1
 export const createRoleMembersBodyUserIdsMax = 10
 
 export const CreateRoleMembersBody = zod.object({
   userIds: zod
     .array(zod.uuid())
-    .min(1)
+    .min(createRoleMembersBodyUserIdsMin)
     .max(createRoleMembersBodyUserIdsMax)
     .describe('ユーザーUUIDの配列'),
 })
@@ -1131,19 +1138,21 @@ export const ListRoleMembersParams = zod.object({
 })
 
 export const listRoleMembersQueryPageDefault = 1
+export const listRoleMembersQueryPageMin = 1
 
 export const listRoleMembersQueryPerPageDefault = 25
+export const listRoleMembersQueryPerPageMin = 1
 export const listRoleMembersQueryPerPageMax = 100
 
 export const ListRoleMembersQueryParams = zod.object({
   page: zod
     .int()
-    .min(1)
+    .min(listRoleMembersQueryPageMin)
     .default(listRoleMembersQueryPageDefault)
     .describe('ページ'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listRoleMembersQueryPerPageMin)
     .max(listRoleMembersQueryPerPageMax)
     .default(listRoleMembersQueryPerPageDefault)
     .describe('1ページあたりの件数'),

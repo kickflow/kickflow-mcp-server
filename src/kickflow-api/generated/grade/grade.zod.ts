@@ -7,8 +7,10 @@ import * as zod from 'zod'
  * @summary 役職の一覧を取得
  */
 export const listGradesQueryPageDefault = 1
+export const listGradesQueryPageMin = 1
 
 export const listGradesQueryPerPageDefault = 25
+export const listGradesQueryPerPageMin = 1
 export const listGradesQueryPerPageMax = 100
 
 export const listGradesQuerySortByRegExp = new RegExp(
@@ -16,10 +18,14 @@ export const listGradesQuerySortByRegExp = new RegExp(
 )
 
 export const ListGradesQueryParams = zod.object({
-  page: zod.int().min(1).default(listGradesQueryPageDefault).describe('ページ'),
+  page: zod
+    .int()
+    .min(listGradesQueryPageMin)
+    .default(listGradesQueryPageDefault)
+    .describe('ページ'),
   perPage: zod
     .int()
-    .min(1)
+    .min(listGradesQueryPerPageMin)
     .max(listGradesQueryPerPageMax)
     .default(listGradesQueryPerPageDefault)
     .describe('1ページあたりの件数'),
