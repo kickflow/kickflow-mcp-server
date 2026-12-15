@@ -3749,7 +3749,31 @@ paths:
                 $ref: '#/components/schemas/TicketDetail'
         '400':
           description: Bad Request
-          $ref: '#/components/responses/BadRequest'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  code:
+                    type: string
+                    description: エラーコード
+                  message:
+                    type: string
+                    description: エラーメッセージ
+                  errors:
+                    description: エラーの詳細です。参照を解決できなかったフィールドがある場合は、そのフィールドの一覧を配列で返します。
+                    oneOf:
+                      - type: object
+                        additionalProperties:
+                          type: array
+                          items:
+                            type: string
+                      - type: array
+                        items:
+                          type: object
+                required:
+                  - code
+                  - message
         '401':
           description: Unauthorized
           $ref: '#/components/responses/Unauthorized'
@@ -3761,7 +3785,31 @@ paths:
           $ref: '#/components/responses/NotFound'
         '422':
           description: Unprocessable Content
-          $ref: '#/components/responses/UnprocessableContent'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  code:
+                    type: string
+                    description: エラーコード
+                  message:
+                    type: string
+                    description: エラーメッセージ
+                  errors:
+                    description: エラーの詳細です。更新する権限の無いフィールドがある場合は、そのフィールドの一覧を配列で返します。
+                    oneOf:
+                      - type: object
+                        additionalProperties:
+                          type: array
+                          items:
+                            type: string
+                      - type: array
+                        items:
+                          type: object
+                required:
+                  - code
+                  - message
         '500':
           description: Internal Server Error
           $ref: '#/components/responses/InternalServerError'
@@ -6259,6 +6307,61 @@ components:
           type: string
           description: エラーメッセージ
           example: hoge must not be empty
+        errors:
+          type: object
+          description: |
+            エラーの理由を、原因となったリクエスト内の位置ごとにまとめたものです。一部のエラーで返します。
+            キーはリクエスト内の位置で、パラメータ名をキャメルケースで表します。
+            フォームのフィールドは、`inputs[formFieldCode=subject].value` のようにフィールドのコードで表します。コードが無いフィールドは、`inputs[formFieldId=...].value` のようにフィールドのIDで表します。
+            明細のフィールドは、`slipItems[slipSectionCode=expense][1].inputs[slipFieldCode=item].value` のように、明細セクションのコードと、セクション内の明細アイテムの0始まりの順番で表します。
+            末尾は、値を指定するパラメータ名（`value`・`generalMasterItemId`・`files` など）です。
+            特定のパラメータに対応しない理由は、キー `base` に入ります。
+            フィールドのID・コードの組が受け付けるフィールドと一致しない場合は、`inputs[formFieldCode=amount]` のように、リクエストでの指定方法（`formFieldId`・`formFieldCode`・`slipFieldId`・`slipFieldCode`）と値でフィールドを表します。明細は `slipItems[slipSectionCode=expense][0].inputs[slipFieldCode=amount]` のように、明細セクションのコードと、セクション内の明細アイテムの0始まりの順番で表します。
+            指定できないフィールド・重複して指定したフィールド・指定されていないフィールドは、それぞれの理由で区別します。
+            値は理由の一覧です。
+          additionalProperties:
+            type: array
+            items:
+              type: string
+          example:
+            name:
+              - can't be blank
+            inputs[formFieldCode=subject].value:
+              - 「件名」は必須項目です
+        permission:
+          type: array
+          items:
+            type: string
+            enum:
+              - tenant
+              - billing
+              - integration
+              - security
+              - audit
+              - stats
+              - workflow
+              - route
+              - pipeline
+              - workflow_misc
+              - user
+              - team
+              - role
+              - master
+              - master_read
+              - ticket_read
+              - ticket_write
+              - label
+              - automation
+          description: |
+            不足している管理権限の配列。値は、ロールの `permissionList` の `permission` と同じです。1回の判定で複数の管理権限を要求する場合は、そのうち不足しているものをすべて返します。
+            不足している権限を付与した後に、別の判定で403を返すことがあります（例: ユーザーの作成で所属を指定すると、ユーザーの管理権限の後にチームの管理権限を判定します）。
+            エラーコードが `missing_permission` で、管理権限が不足している場合にだけ返します。
+          example:
+            - user
+        request_id:
+          type: string
+          description: リクエストID。`500` (`internal_server_error`) の場合だけ返します。問い合わせの際にお知らせください。
+          example: 0f8fad5b-d9cb-469f-a165-70867728950e
       required:
         - code
         - message
@@ -12042,22 +12145,7 @@ components:
       content:
         application/json:
           schema:
-            allOf:
-              - $ref: '#/components/schemas/ErrorResponse'
-              - type: object
-                properties:
-                  errors:
-                    type: object
-                    description: バリデーションエラーの詳細
-                    additionalProperties:
-                      type: array
-                      items:
-                        type: string
-                    example:
-                      name:
-                        - can't be blank
-                      email:
-                        - is invalid
+            $ref: '#/components/schemas/ErrorResponse'
     InternalServerError:
       description: Internal Server Error
       content:
@@ -12066,12 +12154,24 @@ components:
             $ref: '#/components/schemas/ErrorResponse'
     GatewayTimeout:
       description: Gateway Timeout
+      headers:
+        Retry-After:
+          description: 再試行までに待つ秒数
+          schema:
+            type: integer
+            example: 30
       content:
         application/json:
           schema:
             $ref: '#/components/schemas/ErrorResponse'
     ServiceUnavailable:
       description: Service Unavailable
+      headers:
+        Retry-After:
+          description: 再試行までに待つ秒数
+          schema:
+            type: integer
+            example: 30
       content:
         application/json:
           schema:
