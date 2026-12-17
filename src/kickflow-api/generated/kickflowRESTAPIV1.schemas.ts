@@ -1,4 +1,42 @@
 /**
+ * エラーの理由を、原因となったリクエスト内の位置ごとにまとめたものです。一部のエラーで返します。
+ * キーはリクエスト内の位置で、パラメータ名をキャメルケースで表します。
+ * フォームのフィールドは、`inputs[formFieldCode=subject].value` のようにフィールドのコードで表します。コードが無いフィールドは、`inputs[formFieldId=...].value` のようにフィールドのIDで表します。
+ * 明細のフィールドは、`slipItems[slipSectionCode=expense][1].inputs[slipFieldCode=item].value` のように、明細セクションのコードと、セクション内の明細アイテムの0始まりの順番で表します。
+ * 末尾は、値を指定するパラメータ名（`value`・`generalMasterItemId`・`files` など）です。
+ * 特定のパラメータに対応しない理由は、キー `base` に入ります。
+ * フィールドのID・コードの組が受け付けるフィールドと一致しない場合は、`inputs[formFieldCode=amount]` のように、リクエストでの指定方法（`formFieldId`・`formFieldCode`・`slipFieldId`・`slipFieldCode`）と値でフィールドを表します。明細は `slipItems[slipSectionCode=expense][0].inputs[slipFieldCode=amount]` のように、明細セクションのコードと、セクション内の明細アイテムの0始まりの順番で表します。
+ * 指定できないフィールド・重複して指定したフィールド・指定されていないフィールドは、それぞれの理由で区別します。
+ * 値は理由の一覧です。
+ */
+export type ErrorResponseErrors = { [key: string]: string[] }
+
+export type ErrorResponsePermissionItem =
+  (typeof ErrorResponsePermissionItem)[keyof typeof ErrorResponsePermissionItem]
+
+export const ErrorResponsePermissionItem = {
+  tenant: 'tenant',
+  billing: 'billing',
+  integration: 'integration',
+  security: 'security',
+  audit: 'audit',
+  stats: 'stats',
+  workflow: 'workflow',
+  route: 'route',
+  pipeline: 'pipeline',
+  workflow_misc: 'workflow_misc',
+  user: 'user',
+  team: 'team',
+  role: 'role',
+  master: 'master',
+  master_read: 'master_read',
+  ticket_read: 'ticket_read',
+  ticket_write: 'ticket_write',
+  label: 'label',
+  automation: 'automation',
+} as const
+
+/**
  * エラーレスポンス
  */
 export interface ErrorResponse {
@@ -6,6 +44,26 @@ export interface ErrorResponse {
   code: string
   /** エラーメッセージ */
   message: string
+  /**
+   * エラーの理由を、原因となったリクエスト内の位置ごとにまとめたものです。一部のエラーで返します。
+   * キーはリクエスト内の位置で、パラメータ名をキャメルケースで表します。
+   * フォームのフィールドは、`inputs[formFieldCode=subject].value` のようにフィールドのコードで表します。コードが無いフィールドは、`inputs[formFieldId=...].value` のようにフィールドのIDで表します。
+   * 明細のフィールドは、`slipItems[slipSectionCode=expense][1].inputs[slipFieldCode=item].value` のように、明細セクションのコードと、セクション内の明細アイテムの0始まりの順番で表します。
+   * 末尾は、値を指定するパラメータ名（`value`・`generalMasterItemId`・`files` など）です。
+   * 特定のパラメータに対応しない理由は、キー `base` に入ります。
+   * フィールドのID・コードの組が受け付けるフィールドと一致しない場合は、`inputs[formFieldCode=amount]` のように、リクエストでの指定方法（`formFieldId`・`formFieldCode`・`slipFieldId`・`slipFieldCode`）と値でフィールドを表します。明細は `slipItems[slipSectionCode=expense][0].inputs[slipFieldCode=amount]` のように、明細セクションのコードと、セクション内の明細アイテムの0始まりの順番で表します。
+   * 指定できないフィールド・重複して指定したフィールド・指定されていないフィールドは、それぞれの理由で区別します。
+   * 値は理由の一覧です。
+   */
+  errors?: ErrorResponseErrors
+  /**
+   * 不足している管理権限の配列。値は、ロールの `permissionList` の `permission` と同じです。1回の判定で複数の管理権限を要求する場合は、そのうち不足しているものをすべて返します。
+   * 不足している権限を付与した後に、別の判定で403を返すことがあります（例: ユーザーの作成で所属を指定すると、ユーザーの管理権限の後にチームの管理権限を判定します）。
+   * エラーコードが `missing_permission` で、管理権限が不足している場合にだけ返します。
+   */
+  permission?: ErrorResponsePermissionItem[]
+  /** リクエストID。`500` (`internal_server_error`) の場合だけ返します。問い合わせの際にお知らせください。 */
+  request_id?: string
 }
 
 /**
@@ -3699,7 +3757,7 @@ export type TicketDetail = Ticket & {
  * `formFieldId`または`formFieldCode`のいずれか一方を指定してください。両方指定時は`formFieldId`が優先されます。
  * 明細セクション配下の入力には`TicketFormPartialUpdateSlipFieldInput`を使用してください。
  */
-export type TicketFormPartialUpdateInput = unknown & {
+export type TicketFormPartialUpdateInput = {
   /** フォームフィールドのUUID。`formFieldId`または`formFieldCode`のいずれか一方を指定してください。 */
   formFieldId?: string
   /** フォームフィールドのコード。`formFieldId`または`formFieldCode`のいずれか一方を指定してください。 */
@@ -3722,13 +3780,13 @@ export type TicketFormPartialUpdateInput = unknown & {
    * @nullable
    */
   files?: string[] | null
-}
+} & ({ formFieldId: string } | { formFieldCode: string })
 
 /**
  * `PATCH /tickets/{ticketId}/form`の明細セクション配下（`slipItems[].inputs[]`）の入力要素。
  * `slipFieldId`または`slipFieldCode`のいずれか一方を指定してください。両方指定時は`slipFieldId`が優先されます。
  */
-export type TicketFormPartialUpdateSlipFieldInput = unknown & {
+export type TicketFormPartialUpdateSlipFieldInput = {
   /** 明細フィールドのUUID。`slipFieldId`または`slipFieldCode`のいずれか一方を指定してください。 */
   slipFieldId?: string
   /** 明細フィールドのコード。`slipFieldId`または`slipFieldCode`のいずれか一方を指定してください。 */
@@ -3751,14 +3809,14 @@ export type TicketFormPartialUpdateSlipFieldInput = unknown & {
    * @nullable
    */
   files?: string[] | null
-}
+} & ({ slipFieldId: string } | { slipFieldCode: string })
 
 /**
  * `PATCH /tickets/{ticketId}/form`の明細アイテム（1 行）。
  * `slipSectionId`または`slipSectionCode`のいずれか一方を指定してください。両方指定時は`slipSectionId`が優先されます。
  * 同一の`slipSectionId` / `slipSectionCode`を持つ要素を複数指定すると、それらは同じ明細セクション配下の複数行として扱われます。
  */
-export type TicketFormPartialUpdateSlipItem = unknown & {
+export type TicketFormPartialUpdateSlipItem = {
   /** 明細セクションのUUID。`slipSectionId`または`slipSectionCode`のいずれか一方を指定してください。 */
   slipSectionId?: string
   /** 明細セクションのコード。`slipSectionId`または`slipSectionCode`のいずれか一方を指定してください。 */
@@ -3768,7 +3826,7 @@ export type TicketFormPartialUpdateSlipItem = unknown & {
    * 編集可能なフィールドはすべて含めてください。編集できないフィールド（例: 申請者が更新する場合の承認者用フィールド）は指定せずに省略してください（既存値が保持されます）。
    */
   inputs: TicketFormPartialUpdateSlipFieldInput[]
-}
+} & ({ slipSectionId: string } | { slipSectionCode: string })
 
 /**
  * `PATCH /tickets/{ticketId}/form`のリクエストボディ。
@@ -3984,14 +4042,9 @@ export type ForbiddenResponse = ErrorResponse
 export type NotFoundResponse = ErrorResponse
 
 /**
- * バリデーションエラーの詳細
+ * Unprocessable Content
  */
-export type UnprocessableContentResponseErrors = { [key: string]: string[] }
-
-export type UnprocessableContentResponse = ErrorResponse & {
-  /** バリデーションエラーの詳細 */
-  errors?: UnprocessableContentResponseErrors
-}
+export type UnprocessableContentResponse = ErrorResponse
 
 /**
  * Internal Server Error
@@ -4909,6 +4962,38 @@ export type UpdateTicketBody = {
    * @nullable
    */
   approvers?: UpdateTicketBodyApproversItem[] | null
+}
+
+/**
+ * エラーの詳細です。参照を解決できなかったフィールドがある場合は、そのフィールドの一覧を配列で返します。
+ */
+export type UpdateTicketForm400Errors =
+  | { [key: string]: string[] }
+  | { [key: string]: unknown }[]
+
+export type UpdateTicketForm400 = {
+  /** エラーコード */
+  code: string
+  /** エラーメッセージ */
+  message: string
+  /** エラーの詳細です。参照を解決できなかったフィールドがある場合は、そのフィールドの一覧を配列で返します。 */
+  errors?: UpdateTicketForm400Errors
+}
+
+/**
+ * エラーの詳細です。更新する権限の無いフィールドがある場合は、そのフィールドの一覧を配列で返します。
+ */
+export type UpdateTicketForm422Errors =
+  | { [key: string]: string[] }
+  | { [key: string]: unknown }[]
+
+export type UpdateTicketForm422 = {
+  /** エラーコード */
+  code: string
+  /** エラーメッセージ */
+  message: string
+  /** エラーの詳細です。更新する権限の無いフィールドがある場合は、そのフィールドの一覧を配列で返します。 */
+  errors?: UpdateTicketForm422Errors
 }
 
 export type ApproveTicketBody = {
