@@ -2352,13 +2352,13 @@ export const GetWorkflowResponse = zod
                                     id: zod.uuid().describe('UUID'),
                                     name: zod
                                       .string()
-                                      .describe('kintoneアプリ名'),
+                                      .describe('Kintoneアプリ名'),
                                     domain: zod
                                       .string()
-                                      .describe('kintoneドメイン'),
+                                      .describe('Kintoneドメイン'),
                                     appId: zod
                                       .string()
-                                      .describe('kintoneアプリID'),
+                                      .describe('KintoneアプリID'),
                                     code: zod
                                       .string()
                                       .nullable()
@@ -2370,7 +2370,7 @@ export const GetWorkflowResponse = zod
                                       .datetime({ offset: true })
                                       .describe('更新日時'),
                                   })
-                                  .describe('kintone連携'),
+                                  .describe('Kintone連携'),
                                 createdAt: zod.iso
                                   .datetime({ offset: true })
                                   .describe('作成日時'),
@@ -2388,13 +2388,13 @@ export const GetWorkflowResponse = zod
                                         ),
                                       kintoneFieldCode: zod
                                         .string()
-                                        .describe('kintoneフィールドコード'),
+                                        .describe('Kintoneフィールドコード'),
                                       kintoneFieldName: zod
                                         .string()
-                                        .describe('kintoneフィールドコード'),
+                                        .describe('Kintoneフィールド名'),
                                       kintoneFieldType: zod
                                         .string()
-                                        .describe('kintoneフィールドコード'),
+                                        .describe('Kintoneフィールドタイプ'),
                                       formField: zod
                                         .object({
                                           id: zod.uuid().describe('UUID'),
@@ -2576,7 +2576,7 @@ export const GetWorkflowResponse = zod
                                   )
                                   .describe('フィールドへのマッピング設定'),
                               })
-                              .describe('kintone連携設定'),
+                              .describe('Kintone連携設定'),
                             zod.null(),
                           ])
                           .describe(

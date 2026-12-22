@@ -11975,7 +11975,7 @@ components:
     KintoneApp:
       title: KintoneApp
       type: object
-      description: kintone連携
+      description: Kintone連携
       properties:
         id:
           type: string
@@ -11983,13 +11983,13 @@ components:
           description: UUID
         name:
           type: string
-          description: kintoneアプリ名
+          description: Kintoneアプリ名
         domain:
           type: string
-          description: kintoneドメイン
+          description: Kintoneドメイン
         appId:
           type: string
-          description: kintoneアプリID
+          description: KintoneアプリID
         code:
           type:
             - string
@@ -12016,7 +12016,7 @@ components:
       type: object
       x-tags:
         - workflows
-      description: kintone連携設定
+      description: Kintone連携設定
       properties:
         id:
           type: string
@@ -12049,13 +12049,13 @@ components:
                 description: 選択用テーブルで表示する場合true
               kintoneFieldCode:
                 type: string
-                description: kintoneフィールドコード
+                description: Kintoneフィールドコード
               kintoneFieldName:
                 type: string
-                description: kintoneフィールドコード
+                description: Kintoneフィールド名
               kintoneFieldType:
                 type: string
-                description: kintoneフィールドコード
+                description: Kintoneフィールドタイプ
               formField:
                 $ref: '#/components/schemas/FormField'
             required:

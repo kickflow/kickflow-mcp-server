@@ -1387,16 +1387,16 @@ export interface ExternalApiSetting {
 }
 
 /**
- * kintone連携
+ * Kintone連携
  */
 export interface KintoneApp {
   /** UUID */
   id: string
-  /** kintoneアプリ名 */
+  /** Kintoneアプリ名 */
   name: string
-  /** kintoneドメイン */
+  /** Kintoneドメイン */
   domain: string
-  /** kintoneアプリID */
+  /** KintoneアプリID */
   appId: string
   /**
    * コード
@@ -1414,17 +1414,17 @@ export type KintoneAppSettingMappingsItem = {
   id: string
   /** 選択用テーブルで表示する場合true */
   displayInTable: boolean
-  /** kintoneフィールドコード */
+  /** Kintoneフィールドコード */
   kintoneFieldCode: string
-  /** kintoneフィールドコード */
+  /** Kintoneフィールド名 */
   kintoneFieldName: string
-  /** kintoneフィールドコード */
+  /** Kintoneフィールドタイプ */
   kintoneFieldType: string
   formField: FormField
 }
 
 /**
- * kintone連携設定
+ * Kintone連携設定
  */
 export interface KintoneAppSetting {
   /** UUID */
