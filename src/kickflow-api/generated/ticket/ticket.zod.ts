@@ -3210,13 +3210,13 @@ export const ListTicketsResponseItem = zod
                                             id: zod.uuid().describe('UUID'),
                                             name: zod
                                               .string()
-                                              .describe('kintoneアプリ名'),
+                                              .describe('Kintoneアプリ名'),
                                             domain: zod
                                               .string()
-                                              .describe('kintoneドメイン'),
+                                              .describe('Kintoneドメイン'),
                                             appId: zod
                                               .string()
-                                              .describe('kintoneアプリID'),
+                                              .describe('KintoneアプリID'),
                                             code: zod
                                               .string()
                                               .nullable()
@@ -3228,7 +3228,7 @@ export const ListTicketsResponseItem = zod
                                               .datetime({ offset: true })
                                               .describe('更新日時'),
                                           })
-                                          .describe('kintone連携'),
+                                          .describe('Kintone連携'),
                                         createdAt: zod.iso
                                           .datetime({ offset: true })
                                           .describe('作成日時'),
@@ -3247,17 +3247,17 @@ export const ListTicketsResponseItem = zod
                                               kintoneFieldCode: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドコード',
                                                 ),
                                               kintoneFieldName: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールド名',
                                                 ),
                                               kintoneFieldType: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドタイプ',
                                                 ),
                                               formField: zod
                                                 .object({
@@ -3449,7 +3449,7 @@ export const ListTicketsResponseItem = zod
                                             'フィールドへのマッピング設定',
                                           ),
                                       })
-                                      .describe('kintone連携設定'),
+                                      .describe('Kintone連携設定'),
                                     zod.null(),
                                   ])
                                   .describe(
@@ -11755,17 +11755,17 @@ export const ListTicketsResponseItem = zod
                                                       name: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリ名',
+                                                          'Kintoneアプリ名',
                                                         ),
                                                       domain: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneドメイン',
+                                                          'Kintoneドメイン',
                                                         ),
                                                       appId: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリID',
+                                                          'KintoneアプリID',
                                                         ),
                                                       code: zod
                                                         .string()
@@ -11782,7 +11782,7 @@ export const ListTicketsResponseItem = zod
                                                         })
                                                         .describe('更新日時'),
                                                     })
-                                                    .describe('kintone連携'),
+                                                    .describe('Kintone連携'),
                                                   createdAt: zod.iso
                                                     .datetime({ offset: true })
                                                     .describe('作成日時'),
@@ -11803,17 +11803,17 @@ export const ListTicketsResponseItem = zod
                                                         kintoneFieldCode: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドコード',
                                                           ),
                                                         kintoneFieldName: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールド名',
                                                           ),
                                                         kintoneFieldType: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドタイプ',
                                                           ),
                                                         formField: zod
                                                           .object({
@@ -12037,7 +12037,7 @@ export const ListTicketsResponseItem = zod
                                                       'フィールドへのマッピング設定',
                                                     ),
                                                 })
-                                                .describe('kintone連携設定'),
+                                                .describe('Kintone連携設定'),
                                               zod.null(),
                                             ])
                                             .describe(
@@ -24447,13 +24447,13 @@ export const CreateTicketResponse = zod
                                             id: zod.uuid().describe('UUID'),
                                             name: zod
                                               .string()
-                                              .describe('kintoneアプリ名'),
+                                              .describe('Kintoneアプリ名'),
                                             domain: zod
                                               .string()
-                                              .describe('kintoneドメイン'),
+                                              .describe('Kintoneドメイン'),
                                             appId: zod
                                               .string()
-                                              .describe('kintoneアプリID'),
+                                              .describe('KintoneアプリID'),
                                             code: zod
                                               .string()
                                               .nullable()
@@ -24465,7 +24465,7 @@ export const CreateTicketResponse = zod
                                               .datetime({ offset: true })
                                               .describe('更新日時'),
                                           })
-                                          .describe('kintone連携'),
+                                          .describe('Kintone連携'),
                                         createdAt: zod.iso
                                           .datetime({ offset: true })
                                           .describe('作成日時'),
@@ -24484,17 +24484,17 @@ export const CreateTicketResponse = zod
                                               kintoneFieldCode: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドコード',
                                                 ),
                                               kintoneFieldName: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールド名',
                                                 ),
                                               kintoneFieldType: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドタイプ',
                                                 ),
                                               formField: zod
                                                 .object({
@@ -24686,7 +24686,7 @@ export const CreateTicketResponse = zod
                                             'フィールドへのマッピング設定',
                                           ),
                                       })
-                                      .describe('kintone連携設定'),
+                                      .describe('Kintone連携設定'),
                                     zod.null(),
                                   ])
                                   .describe(
@@ -33700,17 +33700,17 @@ export const CreateTicketResponse = zod
                                                       name: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリ名',
+                                                          'Kintoneアプリ名',
                                                         ),
                                                       domain: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneドメイン',
+                                                          'Kintoneドメイン',
                                                         ),
                                                       appId: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリID',
+                                                          'KintoneアプリID',
                                                         ),
                                                       code: zod
                                                         .string()
@@ -33727,7 +33727,7 @@ export const CreateTicketResponse = zod
                                                         })
                                                         .describe('更新日時'),
                                                     })
-                                                    .describe('kintone連携'),
+                                                    .describe('Kintone連携'),
                                                   createdAt: zod.iso
                                                     .datetime({ offset: true })
                                                     .describe('作成日時'),
@@ -33748,17 +33748,17 @@ export const CreateTicketResponse = zod
                                                         kintoneFieldCode: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドコード',
                                                           ),
                                                         kintoneFieldName: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールド名',
                                                           ),
                                                         kintoneFieldType: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドタイプ',
                                                           ),
                                                         formField: zod
                                                           .object({
@@ -33982,7 +33982,7 @@ export const CreateTicketResponse = zod
                                                       'フィールドへのマッピング設定',
                                                     ),
                                                 })
-                                                .describe('kintone連携設定'),
+                                                .describe('Kintone連携設定'),
                                               zod.null(),
                                             ])
                                             .describe(
@@ -42861,17 +42861,17 @@ export const CreateTicketResponse = zod
                                                       name: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリ名',
+                                                          'Kintoneアプリ名',
                                                         ),
                                                       domain: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneドメイン',
+                                                          'Kintoneドメイン',
                                                         ),
                                                       appId: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリID',
+                                                          'KintoneアプリID',
                                                         ),
                                                       code: zod
                                                         .string()
@@ -42888,7 +42888,7 @@ export const CreateTicketResponse = zod
                                                         })
                                                         .describe('更新日時'),
                                                     })
-                                                    .describe('kintone連携'),
+                                                    .describe('Kintone連携'),
                                                   createdAt: zod.iso
                                                     .datetime({ offset: true })
                                                     .describe('作成日時'),
@@ -42909,17 +42909,17 @@ export const CreateTicketResponse = zod
                                                         kintoneFieldCode: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドコード',
                                                           ),
                                                         kintoneFieldName: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールド名',
                                                           ),
                                                         kintoneFieldType: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドタイプ',
                                                           ),
                                                         formField: zod
                                                           .object({
@@ -43143,7 +43143,7 @@ export const CreateTicketResponse = zod
                                                       'フィールドへのマッピング設定',
                                                     ),
                                                 })
-                                                .describe('kintone連携設定'),
+                                                .describe('Kintone連携設定'),
                                               zod.null(),
                                             ])
                                             .describe(
@@ -52764,19 +52764,19 @@ export const CreateTicketResponse = zod
                                                                         name: zod
                                                                           .string()
                                                                           .describe(
-                                                                            'kintoneアプリ名',
+                                                                            'Kintoneアプリ名',
                                                                           ),
                                                                         domain:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneドメイン',
+                                                                              'Kintoneドメイン',
                                                                             ),
                                                                         appId:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneアプリID',
+                                                                              'KintoneアプリID',
                                                                             ),
                                                                         code: zod
                                                                           .string()
@@ -52806,7 +52806,7 @@ export const CreateTicketResponse = zod
                                                                             ),
                                                                       })
                                                                       .describe(
-                                                                        'kintone連携',
+                                                                        'Kintone連携',
                                                                       ),
                                                                   createdAt:
                                                                     zod.iso
@@ -52847,19 +52847,19 @@ export const CreateTicketResponse = zod
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドコード',
                                                                               ),
                                                                           kintoneFieldName:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールド名',
                                                                               ),
                                                                           kintoneFieldType:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドタイプ',
                                                                               ),
                                                                           formField:
                                                                             zod
@@ -53125,7 +53125,7 @@ export const CreateTicketResponse = zod
                                                                     ),
                                                                 })
                                                                 .describe(
-                                                                  'kintone連携設定',
+                                                                  'Kintone連携設定',
                                                                 ),
                                                               zod.null(),
                                                             ])
@@ -64853,19 +64853,19 @@ export const CreateTicketResponse = zod
                                                                         name: zod
                                                                           .string()
                                                                           .describe(
-                                                                            'kintoneアプリ名',
+                                                                            'Kintoneアプリ名',
                                                                           ),
                                                                         domain:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneドメイン',
+                                                                              'Kintoneドメイン',
                                                                             ),
                                                                         appId:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneアプリID',
+                                                                              'KintoneアプリID',
                                                                             ),
                                                                         code: zod
                                                                           .string()
@@ -64895,7 +64895,7 @@ export const CreateTicketResponse = zod
                                                                             ),
                                                                       })
                                                                       .describe(
-                                                                        'kintone連携',
+                                                                        'Kintone連携',
                                                                       ),
                                                                   createdAt:
                                                                     zod.iso
@@ -64936,19 +64936,19 @@ export const CreateTicketResponse = zod
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドコード',
                                                                               ),
                                                                           kintoneFieldName:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールド名',
                                                                               ),
                                                                           kintoneFieldType:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドタイプ',
                                                                               ),
                                                                           formField:
                                                                             zod
@@ -65214,7 +65214,7 @@ export const CreateTicketResponse = zod
                                                                     ),
                                                                 })
                                                                 .describe(
-                                                                  'kintone連携設定',
+                                                                  'Kintone連携設定',
                                                                 ),
                                                               zod.null(),
                                                             ])
@@ -76682,17 +76682,17 @@ export const CreateTicketResponse = zod
                                                               name: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneアプリ名',
+                                                                  'Kintoneアプリ名',
                                                                 ),
                                                               domain: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneドメイン',
+                                                                  'Kintoneドメイン',
                                                                 ),
                                                               appId: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneアプリID',
+                                                                  'KintoneアプリID',
                                                                 ),
                                                               code: zod
                                                                 .string()
@@ -76716,7 +76716,7 @@ export const CreateTicketResponse = zod
                                                                 ),
                                                             })
                                                             .describe(
-                                                              'kintone連携',
+                                                              'Kintone連携',
                                                             ),
                                                           createdAt: zod.iso
                                                             .datetime({
@@ -76750,19 +76750,19 @@ export const CreateTicketResponse = zod
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールドコード',
                                                                     ),
                                                                 kintoneFieldName:
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールド名',
                                                                     ),
                                                                 kintoneFieldType:
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールドタイプ',
                                                                     ),
                                                                 formField: zod
                                                                   .object({
@@ -77011,7 +77011,7 @@ export const CreateTicketResponse = zod
                                                             ),
                                                         })
                                                         .describe(
-                                                          'kintone連携設定',
+                                                          'Kintone連携設定',
                                                         ),
                                                       zod.null(),
                                                     ])
@@ -88415,13 +88415,13 @@ export const ListTasksResponseItem = zod
                                             id: zod.uuid().describe('UUID'),
                                             name: zod
                                               .string()
-                                              .describe('kintoneアプリ名'),
+                                              .describe('Kintoneアプリ名'),
                                             domain: zod
                                               .string()
-                                              .describe('kintoneドメイン'),
+                                              .describe('Kintoneドメイン'),
                                             appId: zod
                                               .string()
-                                              .describe('kintoneアプリID'),
+                                              .describe('KintoneアプリID'),
                                             code: zod
                                               .string()
                                               .nullable()
@@ -88433,7 +88433,7 @@ export const ListTasksResponseItem = zod
                                               .datetime({ offset: true })
                                               .describe('更新日時'),
                                           })
-                                          .describe('kintone連携'),
+                                          .describe('Kintone連携'),
                                         createdAt: zod.iso
                                           .datetime({ offset: true })
                                           .describe('作成日時'),
@@ -88452,17 +88452,17 @@ export const ListTasksResponseItem = zod
                                               kintoneFieldCode: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドコード',
                                                 ),
                                               kintoneFieldName: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールド名',
                                                 ),
                                               kintoneFieldType: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドタイプ',
                                                 ),
                                               formField: zod
                                                 .object({
@@ -88654,7 +88654,7 @@ export const ListTasksResponseItem = zod
                                             'フィールドへのマッピング設定',
                                           ),
                                       })
-                                      .describe('kintone連携設定'),
+                                      .describe('Kintone連携設定'),
                                     zod.null(),
                                   ])
                                   .describe(
@@ -96954,17 +96954,17 @@ export const ListTasksResponseItem = zod
                                                       name: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリ名',
+                                                          'Kintoneアプリ名',
                                                         ),
                                                       domain: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneドメイン',
+                                                          'Kintoneドメイン',
                                                         ),
                                                       appId: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリID',
+                                                          'KintoneアプリID',
                                                         ),
                                                       code: zod
                                                         .string()
@@ -96981,7 +96981,7 @@ export const ListTasksResponseItem = zod
                                                         })
                                                         .describe('更新日時'),
                                                     })
-                                                    .describe('kintone連携'),
+                                                    .describe('Kintone連携'),
                                                   createdAt: zod.iso
                                                     .datetime({ offset: true })
                                                     .describe('作成日時'),
@@ -97002,17 +97002,17 @@ export const ListTasksResponseItem = zod
                                                         kintoneFieldCode: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドコード',
                                                           ),
                                                         kintoneFieldName: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールド名',
                                                           ),
                                                         kintoneFieldType: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドタイプ',
                                                           ),
                                                         formField: zod
                                                           .object({
@@ -97236,7 +97236,7 @@ export const ListTasksResponseItem = zod
                                                       'フィールドへのマッピング設定',
                                                     ),
                                                 })
-                                                .describe('kintone連携設定'),
+                                                .describe('Kintone連携設定'),
                                               zod.null(),
                                             ])
                                             .describe(
@@ -109458,13 +109458,13 @@ export const GetTicketResponse = zod
                                             id: zod.uuid().describe('UUID'),
                                             name: zod
                                               .string()
-                                              .describe('kintoneアプリ名'),
+                                              .describe('Kintoneアプリ名'),
                                             domain: zod
                                               .string()
-                                              .describe('kintoneドメイン'),
+                                              .describe('Kintoneドメイン'),
                                             appId: zod
                                               .string()
-                                              .describe('kintoneアプリID'),
+                                              .describe('KintoneアプリID'),
                                             code: zod
                                               .string()
                                               .nullable()
@@ -109476,7 +109476,7 @@ export const GetTicketResponse = zod
                                               .datetime({ offset: true })
                                               .describe('更新日時'),
                                           })
-                                          .describe('kintone連携'),
+                                          .describe('Kintone連携'),
                                         createdAt: zod.iso
                                           .datetime({ offset: true })
                                           .describe('作成日時'),
@@ -109495,17 +109495,17 @@ export const GetTicketResponse = zod
                                               kintoneFieldCode: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドコード',
                                                 ),
                                               kintoneFieldName: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールド名',
                                                 ),
                                               kintoneFieldType: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドタイプ',
                                                 ),
                                               formField: zod
                                                 .object({
@@ -109697,7 +109697,7 @@ export const GetTicketResponse = zod
                                             'フィールドへのマッピング設定',
                                           ),
                                       })
-                                      .describe('kintone連携設定'),
+                                      .describe('Kintone連携設定'),
                                     zod.null(),
                                   ])
                                   .describe(
@@ -118707,17 +118707,17 @@ export const GetTicketResponse = zod
                                                       name: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリ名',
+                                                          'Kintoneアプリ名',
                                                         ),
                                                       domain: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneドメイン',
+                                                          'Kintoneドメイン',
                                                         ),
                                                       appId: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリID',
+                                                          'KintoneアプリID',
                                                         ),
                                                       code: zod
                                                         .string()
@@ -118734,7 +118734,7 @@ export const GetTicketResponse = zod
                                                         })
                                                         .describe('更新日時'),
                                                     })
-                                                    .describe('kintone連携'),
+                                                    .describe('Kintone連携'),
                                                   createdAt: zod.iso
                                                     .datetime({ offset: true })
                                                     .describe('作成日時'),
@@ -118755,17 +118755,17 @@ export const GetTicketResponse = zod
                                                         kintoneFieldCode: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドコード',
                                                           ),
                                                         kintoneFieldName: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールド名',
                                                           ),
                                                         kintoneFieldType: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドタイプ',
                                                           ),
                                                         formField: zod
                                                           .object({
@@ -118989,7 +118989,7 @@ export const GetTicketResponse = zod
                                                       'フィールドへのマッピング設定',
                                                     ),
                                                 })
-                                                .describe('kintone連携設定'),
+                                                .describe('Kintone連携設定'),
                                               zod.null(),
                                             ])
                                             .describe(
@@ -127868,17 +127868,17 @@ export const GetTicketResponse = zod
                                                       name: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリ名',
+                                                          'Kintoneアプリ名',
                                                         ),
                                                       domain: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneドメイン',
+                                                          'Kintoneドメイン',
                                                         ),
                                                       appId: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリID',
+                                                          'KintoneアプリID',
                                                         ),
                                                       code: zod
                                                         .string()
@@ -127895,7 +127895,7 @@ export const GetTicketResponse = zod
                                                         })
                                                         .describe('更新日時'),
                                                     })
-                                                    .describe('kintone連携'),
+                                                    .describe('Kintone連携'),
                                                   createdAt: zod.iso
                                                     .datetime({ offset: true })
                                                     .describe('作成日時'),
@@ -127916,17 +127916,17 @@ export const GetTicketResponse = zod
                                                         kintoneFieldCode: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドコード',
                                                           ),
                                                         kintoneFieldName: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールド名',
                                                           ),
                                                         kintoneFieldType: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドタイプ',
                                                           ),
                                                         formField: zod
                                                           .object({
@@ -128150,7 +128150,7 @@ export const GetTicketResponse = zod
                                                       'フィールドへのマッピング設定',
                                                     ),
                                                 })
-                                                .describe('kintone連携設定'),
+                                                .describe('Kintone連携設定'),
                                               zod.null(),
                                             ])
                                             .describe(
@@ -137771,19 +137771,19 @@ export const GetTicketResponse = zod
                                                                         name: zod
                                                                           .string()
                                                                           .describe(
-                                                                            'kintoneアプリ名',
+                                                                            'Kintoneアプリ名',
                                                                           ),
                                                                         domain:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneドメイン',
+                                                                              'Kintoneドメイン',
                                                                             ),
                                                                         appId:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneアプリID',
+                                                                              'KintoneアプリID',
                                                                             ),
                                                                         code: zod
                                                                           .string()
@@ -137813,7 +137813,7 @@ export const GetTicketResponse = zod
                                                                             ),
                                                                       })
                                                                       .describe(
-                                                                        'kintone連携',
+                                                                        'Kintone連携',
                                                                       ),
                                                                   createdAt:
                                                                     zod.iso
@@ -137854,19 +137854,19 @@ export const GetTicketResponse = zod
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドコード',
                                                                               ),
                                                                           kintoneFieldName:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールド名',
                                                                               ),
                                                                           kintoneFieldType:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドタイプ',
                                                                               ),
                                                                           formField:
                                                                             zod
@@ -138132,7 +138132,7 @@ export const GetTicketResponse = zod
                                                                     ),
                                                                 })
                                                                 .describe(
-                                                                  'kintone連携設定',
+                                                                  'Kintone連携設定',
                                                                 ),
                                                               zod.null(),
                                                             ])
@@ -149860,19 +149860,19 @@ export const GetTicketResponse = zod
                                                                         name: zod
                                                                           .string()
                                                                           .describe(
-                                                                            'kintoneアプリ名',
+                                                                            'Kintoneアプリ名',
                                                                           ),
                                                                         domain:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneドメイン',
+                                                                              'Kintoneドメイン',
                                                                             ),
                                                                         appId:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneアプリID',
+                                                                              'KintoneアプリID',
                                                                             ),
                                                                         code: zod
                                                                           .string()
@@ -149902,7 +149902,7 @@ export const GetTicketResponse = zod
                                                                             ),
                                                                       })
                                                                       .describe(
-                                                                        'kintone連携',
+                                                                        'Kintone連携',
                                                                       ),
                                                                   createdAt:
                                                                     zod.iso
@@ -149943,19 +149943,19 @@ export const GetTicketResponse = zod
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドコード',
                                                                               ),
                                                                           kintoneFieldName:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールド名',
                                                                               ),
                                                                           kintoneFieldType:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドタイプ',
                                                                               ),
                                                                           formField:
                                                                             zod
@@ -150221,7 +150221,7 @@ export const GetTicketResponse = zod
                                                                     ),
                                                                 })
                                                                 .describe(
-                                                                  'kintone連携設定',
+                                                                  'Kintone連携設定',
                                                                 ),
                                                               zod.null(),
                                                             ])
@@ -161681,17 +161681,17 @@ export const GetTicketResponse = zod
                                                               name: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneアプリ名',
+                                                                  'Kintoneアプリ名',
                                                                 ),
                                                               domain: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneドメイン',
+                                                                  'Kintoneドメイン',
                                                                 ),
                                                               appId: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneアプリID',
+                                                                  'KintoneアプリID',
                                                                 ),
                                                               code: zod
                                                                 .string()
@@ -161715,7 +161715,7 @@ export const GetTicketResponse = zod
                                                                 ),
                                                             })
                                                             .describe(
-                                                              'kintone連携',
+                                                              'Kintone連携',
                                                             ),
                                                           createdAt: zod.iso
                                                             .datetime({
@@ -161749,19 +161749,19 @@ export const GetTicketResponse = zod
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールドコード',
                                                                     ),
                                                                 kintoneFieldName:
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールド名',
                                                                     ),
                                                                 kintoneFieldType:
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールドタイプ',
                                                                     ),
                                                                 formField: zod
                                                                   .object({
@@ -162010,7 +162010,7 @@ export const GetTicketResponse = zod
                                                             ),
                                                         })
                                                         .describe(
-                                                          'kintone連携設定',
+                                                          'Kintone連携設定',
                                                         ),
                                                       zod.null(),
                                                     ])
@@ -176196,13 +176196,13 @@ export const UpdateTicketResponse = zod
                                             id: zod.uuid().describe('UUID'),
                                             name: zod
                                               .string()
-                                              .describe('kintoneアプリ名'),
+                                              .describe('Kintoneアプリ名'),
                                             domain: zod
                                               .string()
-                                              .describe('kintoneドメイン'),
+                                              .describe('Kintoneドメイン'),
                                             appId: zod
                                               .string()
-                                              .describe('kintoneアプリID'),
+                                              .describe('KintoneアプリID'),
                                             code: zod
                                               .string()
                                               .nullable()
@@ -176214,7 +176214,7 @@ export const UpdateTicketResponse = zod
                                               .datetime({ offset: true })
                                               .describe('更新日時'),
                                           })
-                                          .describe('kintone連携'),
+                                          .describe('Kintone連携'),
                                         createdAt: zod.iso
                                           .datetime({ offset: true })
                                           .describe('作成日時'),
@@ -176233,17 +176233,17 @@ export const UpdateTicketResponse = zod
                                               kintoneFieldCode: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドコード',
                                                 ),
                                               kintoneFieldName: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールド名',
                                                 ),
                                               kintoneFieldType: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドタイプ',
                                                 ),
                                               formField: zod
                                                 .object({
@@ -176435,7 +176435,7 @@ export const UpdateTicketResponse = zod
                                             'フィールドへのマッピング設定',
                                           ),
                                       })
-                                      .describe('kintone連携設定'),
+                                      .describe('Kintone連携設定'),
                                     zod.null(),
                                   ])
                                   .describe(
@@ -185449,17 +185449,17 @@ export const UpdateTicketResponse = zod
                                                       name: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリ名',
+                                                          'Kintoneアプリ名',
                                                         ),
                                                       domain: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneドメイン',
+                                                          'Kintoneドメイン',
                                                         ),
                                                       appId: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリID',
+                                                          'KintoneアプリID',
                                                         ),
                                                       code: zod
                                                         .string()
@@ -185476,7 +185476,7 @@ export const UpdateTicketResponse = zod
                                                         })
                                                         .describe('更新日時'),
                                                     })
-                                                    .describe('kintone連携'),
+                                                    .describe('Kintone連携'),
                                                   createdAt: zod.iso
                                                     .datetime({ offset: true })
                                                     .describe('作成日時'),
@@ -185497,17 +185497,17 @@ export const UpdateTicketResponse = zod
                                                         kintoneFieldCode: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドコード',
                                                           ),
                                                         kintoneFieldName: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールド名',
                                                           ),
                                                         kintoneFieldType: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドタイプ',
                                                           ),
                                                         formField: zod
                                                           .object({
@@ -185731,7 +185731,7 @@ export const UpdateTicketResponse = zod
                                                       'フィールドへのマッピング設定',
                                                     ),
                                                 })
-                                                .describe('kintone連携設定'),
+                                                .describe('Kintone連携設定'),
                                               zod.null(),
                                             ])
                                             .describe(
@@ -194610,17 +194610,17 @@ export const UpdateTicketResponse = zod
                                                       name: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリ名',
+                                                          'Kintoneアプリ名',
                                                         ),
                                                       domain: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneドメイン',
+                                                          'Kintoneドメイン',
                                                         ),
                                                       appId: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリID',
+                                                          'KintoneアプリID',
                                                         ),
                                                       code: zod
                                                         .string()
@@ -194637,7 +194637,7 @@ export const UpdateTicketResponse = zod
                                                         })
                                                         .describe('更新日時'),
                                                     })
-                                                    .describe('kintone連携'),
+                                                    .describe('Kintone連携'),
                                                   createdAt: zod.iso
                                                     .datetime({ offset: true })
                                                     .describe('作成日時'),
@@ -194658,17 +194658,17 @@ export const UpdateTicketResponse = zod
                                                         kintoneFieldCode: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドコード',
                                                           ),
                                                         kintoneFieldName: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールド名',
                                                           ),
                                                         kintoneFieldType: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドタイプ',
                                                           ),
                                                         formField: zod
                                                           .object({
@@ -194892,7 +194892,7 @@ export const UpdateTicketResponse = zod
                                                       'フィールドへのマッピング設定',
                                                     ),
                                                 })
-                                                .describe('kintone連携設定'),
+                                                .describe('Kintone連携設定'),
                                               zod.null(),
                                             ])
                                             .describe(
@@ -204513,19 +204513,19 @@ export const UpdateTicketResponse = zod
                                                                         name: zod
                                                                           .string()
                                                                           .describe(
-                                                                            'kintoneアプリ名',
+                                                                            'Kintoneアプリ名',
                                                                           ),
                                                                         domain:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneドメイン',
+                                                                              'Kintoneドメイン',
                                                                             ),
                                                                         appId:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneアプリID',
+                                                                              'KintoneアプリID',
                                                                             ),
                                                                         code: zod
                                                                           .string()
@@ -204555,7 +204555,7 @@ export const UpdateTicketResponse = zod
                                                                             ),
                                                                       })
                                                                       .describe(
-                                                                        'kintone連携',
+                                                                        'Kintone連携',
                                                                       ),
                                                                   createdAt:
                                                                     zod.iso
@@ -204596,19 +204596,19 @@ export const UpdateTicketResponse = zod
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドコード',
                                                                               ),
                                                                           kintoneFieldName:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールド名',
                                                                               ),
                                                                           kintoneFieldType:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドタイプ',
                                                                               ),
                                                                           formField:
                                                                             zod
@@ -204874,7 +204874,7 @@ export const UpdateTicketResponse = zod
                                                                     ),
                                                                 })
                                                                 .describe(
-                                                                  'kintone連携設定',
+                                                                  'Kintone連携設定',
                                                                 ),
                                                               zod.null(),
                                                             ])
@@ -216602,19 +216602,19 @@ export const UpdateTicketResponse = zod
                                                                         name: zod
                                                                           .string()
                                                                           .describe(
-                                                                            'kintoneアプリ名',
+                                                                            'Kintoneアプリ名',
                                                                           ),
                                                                         domain:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneドメイン',
+                                                                              'Kintoneドメイン',
                                                                             ),
                                                                         appId:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneアプリID',
+                                                                              'KintoneアプリID',
                                                                             ),
                                                                         code: zod
                                                                           .string()
@@ -216644,7 +216644,7 @@ export const UpdateTicketResponse = zod
                                                                             ),
                                                                       })
                                                                       .describe(
-                                                                        'kintone連携',
+                                                                        'Kintone連携',
                                                                       ),
                                                                   createdAt:
                                                                     zod.iso
@@ -216685,19 +216685,19 @@ export const UpdateTicketResponse = zod
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドコード',
                                                                               ),
                                                                           kintoneFieldName:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールド名',
                                                                               ),
                                                                           kintoneFieldType:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドタイプ',
                                                                               ),
                                                                           formField:
                                                                             zod
@@ -216963,7 +216963,7 @@ export const UpdateTicketResponse = zod
                                                                     ),
                                                                 })
                                                                 .describe(
-                                                                  'kintone連携設定',
+                                                                  'Kintone連携設定',
                                                                 ),
                                                               zod.null(),
                                                             ])
@@ -228431,17 +228431,17 @@ export const UpdateTicketResponse = zod
                                                               name: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneアプリ名',
+                                                                  'Kintoneアプリ名',
                                                                 ),
                                                               domain: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneドメイン',
+                                                                  'Kintoneドメイン',
                                                                 ),
                                                               appId: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneアプリID',
+                                                                  'KintoneアプリID',
                                                                 ),
                                                               code: zod
                                                                 .string()
@@ -228465,7 +228465,7 @@ export const UpdateTicketResponse = zod
                                                                 ),
                                                             })
                                                             .describe(
-                                                              'kintone連携',
+                                                              'Kintone連携',
                                                             ),
                                                           createdAt: zod.iso
                                                             .datetime({
@@ -228499,19 +228499,19 @@ export const UpdateTicketResponse = zod
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールドコード',
                                                                     ),
                                                                 kintoneFieldName:
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールド名',
                                                                     ),
                                                                 kintoneFieldType:
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールドタイプ',
                                                                     ),
                                                                 formField: zod
                                                                   .object({
@@ -228760,7 +228760,7 @@ export const UpdateTicketResponse = zod
                                                             ),
                                                         })
                                                         .describe(
-                                                          'kintone連携設定',
+                                                          'Kintone連携設定',
                                                         ),
                                                       zod.null(),
                                                     ])
@@ -243683,13 +243683,13 @@ export const UpdateTicketFormResponse = zod
                                             id: zod.uuid().describe('UUID'),
                                             name: zod
                                               .string()
-                                              .describe('kintoneアプリ名'),
+                                              .describe('Kintoneアプリ名'),
                                             domain: zod
                                               .string()
-                                              .describe('kintoneドメイン'),
+                                              .describe('Kintoneドメイン'),
                                             appId: zod
                                               .string()
-                                              .describe('kintoneアプリID'),
+                                              .describe('KintoneアプリID'),
                                             code: zod
                                               .string()
                                               .nullable()
@@ -243701,7 +243701,7 @@ export const UpdateTicketFormResponse = zod
                                               .datetime({ offset: true })
                                               .describe('更新日時'),
                                           })
-                                          .describe('kintone連携'),
+                                          .describe('Kintone連携'),
                                         createdAt: zod.iso
                                           .datetime({ offset: true })
                                           .describe('作成日時'),
@@ -243720,17 +243720,17 @@ export const UpdateTicketFormResponse = zod
                                               kintoneFieldCode: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドコード',
                                                 ),
                                               kintoneFieldName: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールド名',
                                                 ),
                                               kintoneFieldType: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドタイプ',
                                                 ),
                                               formField: zod
                                                 .object({
@@ -243922,7 +243922,7 @@ export const UpdateTicketFormResponse = zod
                                             'フィールドへのマッピング設定',
                                           ),
                                       })
-                                      .describe('kintone連携設定'),
+                                      .describe('Kintone連携設定'),
                                     zod.null(),
                                   ])
                                   .describe(
@@ -252948,17 +252948,17 @@ export const UpdateTicketFormResponse = zod
                                                       name: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリ名',
+                                                          'Kintoneアプリ名',
                                                         ),
                                                       domain: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneドメイン',
+                                                          'Kintoneドメイン',
                                                         ),
                                                       appId: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリID',
+                                                          'KintoneアプリID',
                                                         ),
                                                       code: zod
                                                         .string()
@@ -252975,7 +252975,7 @@ export const UpdateTicketFormResponse = zod
                                                         })
                                                         .describe('更新日時'),
                                                     })
-                                                    .describe('kintone連携'),
+                                                    .describe('Kintone連携'),
                                                   createdAt: zod.iso
                                                     .datetime({ offset: true })
                                                     .describe('作成日時'),
@@ -252996,17 +252996,17 @@ export const UpdateTicketFormResponse = zod
                                                         kintoneFieldCode: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドコード',
                                                           ),
                                                         kintoneFieldName: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールド名',
                                                           ),
                                                         kintoneFieldType: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドタイプ',
                                                           ),
                                                         formField: zod
                                                           .object({
@@ -253230,7 +253230,7 @@ export const UpdateTicketFormResponse = zod
                                                       'フィールドへのマッピング設定',
                                                     ),
                                                 })
-                                                .describe('kintone連携設定'),
+                                                .describe('Kintone連携設定'),
                                               zod.null(),
                                             ])
                                             .describe(
@@ -262111,17 +262111,17 @@ export const UpdateTicketFormResponse = zod
                                                       name: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリ名',
+                                                          'Kintoneアプリ名',
                                                         ),
                                                       domain: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneドメイン',
+                                                          'Kintoneドメイン',
                                                         ),
                                                       appId: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリID',
+                                                          'KintoneアプリID',
                                                         ),
                                                       code: zod
                                                         .string()
@@ -262138,7 +262138,7 @@ export const UpdateTicketFormResponse = zod
                                                         })
                                                         .describe('更新日時'),
                                                     })
-                                                    .describe('kintone連携'),
+                                                    .describe('Kintone連携'),
                                                   createdAt: zod.iso
                                                     .datetime({ offset: true })
                                                     .describe('作成日時'),
@@ -262159,17 +262159,17 @@ export const UpdateTicketFormResponse = zod
                                                         kintoneFieldCode: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドコード',
                                                           ),
                                                         kintoneFieldName: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールド名',
                                                           ),
                                                         kintoneFieldType: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドタイプ',
                                                           ),
                                                         formField: zod
                                                           .object({
@@ -262393,7 +262393,7 @@ export const UpdateTicketFormResponse = zod
                                                       'フィールドへのマッピング設定',
                                                     ),
                                                 })
-                                                .describe('kintone連携設定'),
+                                                .describe('Kintone連携設定'),
                                               zod.null(),
                                             ])
                                             .describe(
@@ -272014,19 +272014,19 @@ export const UpdateTicketFormResponse = zod
                                                                         name: zod
                                                                           .string()
                                                                           .describe(
-                                                                            'kintoneアプリ名',
+                                                                            'Kintoneアプリ名',
                                                                           ),
                                                                         domain:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneドメイン',
+                                                                              'Kintoneドメイン',
                                                                             ),
                                                                         appId:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneアプリID',
+                                                                              'KintoneアプリID',
                                                                             ),
                                                                         code: zod
                                                                           .string()
@@ -272056,7 +272056,7 @@ export const UpdateTicketFormResponse = zod
                                                                             ),
                                                                       })
                                                                       .describe(
-                                                                        'kintone連携',
+                                                                        'Kintone連携',
                                                                       ),
                                                                   createdAt:
                                                                     zod.iso
@@ -272097,19 +272097,19 @@ export const UpdateTicketFormResponse = zod
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドコード',
                                                                               ),
                                                                           kintoneFieldName:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールド名',
                                                                               ),
                                                                           kintoneFieldType:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドタイプ',
                                                                               ),
                                                                           formField:
                                                                             zod
@@ -272375,7 +272375,7 @@ export const UpdateTicketFormResponse = zod
                                                                     ),
                                                                 })
                                                                 .describe(
-                                                                  'kintone連携設定',
+                                                                  'Kintone連携設定',
                                                                 ),
                                                               zod.null(),
                                                             ])
@@ -284103,19 +284103,19 @@ export const UpdateTicketFormResponse = zod
                                                                         name: zod
                                                                           .string()
                                                                           .describe(
-                                                                            'kintoneアプリ名',
+                                                                            'Kintoneアプリ名',
                                                                           ),
                                                                         domain:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneドメイン',
+                                                                              'Kintoneドメイン',
                                                                             ),
                                                                         appId:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneアプリID',
+                                                                              'KintoneアプリID',
                                                                             ),
                                                                         code: zod
                                                                           .string()
@@ -284145,7 +284145,7 @@ export const UpdateTicketFormResponse = zod
                                                                             ),
                                                                       })
                                                                       .describe(
-                                                                        'kintone連携',
+                                                                        'Kintone連携',
                                                                       ),
                                                                   createdAt:
                                                                     zod.iso
@@ -284186,19 +284186,19 @@ export const UpdateTicketFormResponse = zod
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドコード',
                                                                               ),
                                                                           kintoneFieldName:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールド名',
                                                                               ),
                                                                           kintoneFieldType:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドタイプ',
                                                                               ),
                                                                           formField:
                                                                             zod
@@ -284464,7 +284464,7 @@ export const UpdateTicketFormResponse = zod
                                                                     ),
                                                                 })
                                                                 .describe(
-                                                                  'kintone連携設定',
+                                                                  'Kintone連携設定',
                                                                 ),
                                                               zod.null(),
                                                             ])
@@ -295946,17 +295946,17 @@ export const UpdateTicketFormResponse = zod
                                                               name: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneアプリ名',
+                                                                  'Kintoneアプリ名',
                                                                 ),
                                                               domain: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneドメイン',
+                                                                  'Kintoneドメイン',
                                                                 ),
                                                               appId: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneアプリID',
+                                                                  'KintoneアプリID',
                                                                 ),
                                                               code: zod
                                                                 .string()
@@ -295980,7 +295980,7 @@ export const UpdateTicketFormResponse = zod
                                                                 ),
                                                             })
                                                             .describe(
-                                                              'kintone連携',
+                                                              'Kintone連携',
                                                             ),
                                                           createdAt: zod.iso
                                                             .datetime({
@@ -296014,19 +296014,19 @@ export const UpdateTicketFormResponse = zod
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールドコード',
                                                                     ),
                                                                 kintoneFieldName:
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールド名',
                                                                     ),
                                                                 kintoneFieldType:
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールドタイプ',
                                                                     ),
                                                                 formField: zod
                                                                   .object({
@@ -296275,7 +296275,7 @@ export const UpdateTicketFormResponse = zod
                                                             ),
                                                         })
                                                         .describe(
-                                                          'kintone連携設定',
+                                                          'Kintone連携設定',
                                                         ),
                                                       zod.null(),
                                                     ])
@@ -310290,13 +310290,13 @@ export const ApproveTicketResponse = zod
                                             id: zod.uuid().describe('UUID'),
                                             name: zod
                                               .string()
-                                              .describe('kintoneアプリ名'),
+                                              .describe('Kintoneアプリ名'),
                                             domain: zod
                                               .string()
-                                              .describe('kintoneドメイン'),
+                                              .describe('Kintoneドメイン'),
                                             appId: zod
                                               .string()
-                                              .describe('kintoneアプリID'),
+                                              .describe('KintoneアプリID'),
                                             code: zod
                                               .string()
                                               .nullable()
@@ -310308,7 +310308,7 @@ export const ApproveTicketResponse = zod
                                               .datetime({ offset: true })
                                               .describe('更新日時'),
                                           })
-                                          .describe('kintone連携'),
+                                          .describe('Kintone連携'),
                                         createdAt: zod.iso
                                           .datetime({ offset: true })
                                           .describe('作成日時'),
@@ -310327,17 +310327,17 @@ export const ApproveTicketResponse = zod
                                               kintoneFieldCode: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドコード',
                                                 ),
                                               kintoneFieldName: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールド名',
                                                 ),
                                               kintoneFieldType: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドタイプ',
                                                 ),
                                               formField: zod
                                                 .object({
@@ -310529,7 +310529,7 @@ export const ApproveTicketResponse = zod
                                             'フィールドへのマッピング設定',
                                           ),
                                       })
-                                      .describe('kintone連携設定'),
+                                      .describe('Kintone連携設定'),
                                     zod.null(),
                                   ])
                                   .describe(
@@ -319545,17 +319545,17 @@ export const ApproveTicketResponse = zod
                                                       name: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリ名',
+                                                          'Kintoneアプリ名',
                                                         ),
                                                       domain: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneドメイン',
+                                                          'Kintoneドメイン',
                                                         ),
                                                       appId: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリID',
+                                                          'KintoneアプリID',
                                                         ),
                                                       code: zod
                                                         .string()
@@ -319572,7 +319572,7 @@ export const ApproveTicketResponse = zod
                                                         })
                                                         .describe('更新日時'),
                                                     })
-                                                    .describe('kintone連携'),
+                                                    .describe('Kintone連携'),
                                                   createdAt: zod.iso
                                                     .datetime({ offset: true })
                                                     .describe('作成日時'),
@@ -319593,17 +319593,17 @@ export const ApproveTicketResponse = zod
                                                         kintoneFieldCode: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドコード',
                                                           ),
                                                         kintoneFieldName: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールド名',
                                                           ),
                                                         kintoneFieldType: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドタイプ',
                                                           ),
                                                         formField: zod
                                                           .object({
@@ -319827,7 +319827,7 @@ export const ApproveTicketResponse = zod
                                                       'フィールドへのマッピング設定',
                                                     ),
                                                 })
-                                                .describe('kintone連携設定'),
+                                                .describe('Kintone連携設定'),
                                               zod.null(),
                                             ])
                                             .describe(
@@ -328706,17 +328706,17 @@ export const ApproveTicketResponse = zod
                                                       name: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリ名',
+                                                          'Kintoneアプリ名',
                                                         ),
                                                       domain: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneドメイン',
+                                                          'Kintoneドメイン',
                                                         ),
                                                       appId: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリID',
+                                                          'KintoneアプリID',
                                                         ),
                                                       code: zod
                                                         .string()
@@ -328733,7 +328733,7 @@ export const ApproveTicketResponse = zod
                                                         })
                                                         .describe('更新日時'),
                                                     })
-                                                    .describe('kintone連携'),
+                                                    .describe('Kintone連携'),
                                                   createdAt: zod.iso
                                                     .datetime({ offset: true })
                                                     .describe('作成日時'),
@@ -328754,17 +328754,17 @@ export const ApproveTicketResponse = zod
                                                         kintoneFieldCode: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドコード',
                                                           ),
                                                         kintoneFieldName: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールド名',
                                                           ),
                                                         kintoneFieldType: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドタイプ',
                                                           ),
                                                         formField: zod
                                                           .object({
@@ -328988,7 +328988,7 @@ export const ApproveTicketResponse = zod
                                                       'フィールドへのマッピング設定',
                                                     ),
                                                 })
-                                                .describe('kintone連携設定'),
+                                                .describe('Kintone連携設定'),
                                               zod.null(),
                                             ])
                                             .describe(
@@ -338609,19 +338609,19 @@ export const ApproveTicketResponse = zod
                                                                         name: zod
                                                                           .string()
                                                                           .describe(
-                                                                            'kintoneアプリ名',
+                                                                            'Kintoneアプリ名',
                                                                           ),
                                                                         domain:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneドメイン',
+                                                                              'Kintoneドメイン',
                                                                             ),
                                                                         appId:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneアプリID',
+                                                                              'KintoneアプリID',
                                                                             ),
                                                                         code: zod
                                                                           .string()
@@ -338651,7 +338651,7 @@ export const ApproveTicketResponse = zod
                                                                             ),
                                                                       })
                                                                       .describe(
-                                                                        'kintone連携',
+                                                                        'Kintone連携',
                                                                       ),
                                                                   createdAt:
                                                                     zod.iso
@@ -338692,19 +338692,19 @@ export const ApproveTicketResponse = zod
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドコード',
                                                                               ),
                                                                           kintoneFieldName:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールド名',
                                                                               ),
                                                                           kintoneFieldType:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドタイプ',
                                                                               ),
                                                                           formField:
                                                                             zod
@@ -338970,7 +338970,7 @@ export const ApproveTicketResponse = zod
                                                                     ),
                                                                 })
                                                                 .describe(
-                                                                  'kintone連携設定',
+                                                                  'Kintone連携設定',
                                                                 ),
                                                               zod.null(),
                                                             ])
@@ -350698,19 +350698,19 @@ export const ApproveTicketResponse = zod
                                                                         name: zod
                                                                           .string()
                                                                           .describe(
-                                                                            'kintoneアプリ名',
+                                                                            'Kintoneアプリ名',
                                                                           ),
                                                                         domain:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneドメイン',
+                                                                              'Kintoneドメイン',
                                                                             ),
                                                                         appId:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneアプリID',
+                                                                              'KintoneアプリID',
                                                                             ),
                                                                         code: zod
                                                                           .string()
@@ -350740,7 +350740,7 @@ export const ApproveTicketResponse = zod
                                                                             ),
                                                                       })
                                                                       .describe(
-                                                                        'kintone連携',
+                                                                        'Kintone連携',
                                                                       ),
                                                                   createdAt:
                                                                     zod.iso
@@ -350781,19 +350781,19 @@ export const ApproveTicketResponse = zod
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドコード',
                                                                               ),
                                                                           kintoneFieldName:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールド名',
                                                                               ),
                                                                           kintoneFieldType:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドタイプ',
                                                                               ),
                                                                           formField:
                                                                             zod
@@ -351059,7 +351059,7 @@ export const ApproveTicketResponse = zod
                                                                     ),
                                                                 })
                                                                 .describe(
-                                                                  'kintone連携設定',
+                                                                  'Kintone連携設定',
                                                                 ),
                                                               zod.null(),
                                                             ])
@@ -362531,17 +362531,17 @@ export const ApproveTicketResponse = zod
                                                               name: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneアプリ名',
+                                                                  'Kintoneアプリ名',
                                                                 ),
                                                               domain: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneドメイン',
+                                                                  'Kintoneドメイン',
                                                                 ),
                                                               appId: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneアプリID',
+                                                                  'KintoneアプリID',
                                                                 ),
                                                               code: zod
                                                                 .string()
@@ -362565,7 +362565,7 @@ export const ApproveTicketResponse = zod
                                                                 ),
                                                             })
                                                             .describe(
-                                                              'kintone連携',
+                                                              'Kintone連携',
                                                             ),
                                                           createdAt: zod.iso
                                                             .datetime({
@@ -362599,19 +362599,19 @@ export const ApproveTicketResponse = zod
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールドコード',
                                                                     ),
                                                                 kintoneFieldName:
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールド名',
                                                                     ),
                                                                 kintoneFieldType:
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールドタイプ',
                                                                     ),
                                                                 formField: zod
                                                                   .object({
@@ -362860,7 +362860,7 @@ export const ApproveTicketResponse = zod
                                                             ),
                                                         })
                                                         .describe(
-                                                          'kintone連携設定',
+                                                          'Kintone連携設定',
                                                         ),
                                                       zod.null(),
                                                     ])
@@ -376868,13 +376868,13 @@ export const RejectTicketResponse = zod
                                             id: zod.uuid().describe('UUID'),
                                             name: zod
                                               .string()
-                                              .describe('kintoneアプリ名'),
+                                              .describe('Kintoneアプリ名'),
                                             domain: zod
                                               .string()
-                                              .describe('kintoneドメイン'),
+                                              .describe('Kintoneドメイン'),
                                             appId: zod
                                               .string()
-                                              .describe('kintoneアプリID'),
+                                              .describe('KintoneアプリID'),
                                             code: zod
                                               .string()
                                               .nullable()
@@ -376886,7 +376886,7 @@ export const RejectTicketResponse = zod
                                               .datetime({ offset: true })
                                               .describe('更新日時'),
                                           })
-                                          .describe('kintone連携'),
+                                          .describe('Kintone連携'),
                                         createdAt: zod.iso
                                           .datetime({ offset: true })
                                           .describe('作成日時'),
@@ -376905,17 +376905,17 @@ export const RejectTicketResponse = zod
                                               kintoneFieldCode: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドコード',
                                                 ),
                                               kintoneFieldName: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールド名',
                                                 ),
                                               kintoneFieldType: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドタイプ',
                                                 ),
                                               formField: zod
                                                 .object({
@@ -377107,7 +377107,7 @@ export const RejectTicketResponse = zod
                                             'フィールドへのマッピング設定',
                                           ),
                                       })
-                                      .describe('kintone連携設定'),
+                                      .describe('Kintone連携設定'),
                                     zod.null(),
                                   ])
                                   .describe(
@@ -386121,17 +386121,17 @@ export const RejectTicketResponse = zod
                                                       name: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリ名',
+                                                          'Kintoneアプリ名',
                                                         ),
                                                       domain: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneドメイン',
+                                                          'Kintoneドメイン',
                                                         ),
                                                       appId: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリID',
+                                                          'KintoneアプリID',
                                                         ),
                                                       code: zod
                                                         .string()
@@ -386148,7 +386148,7 @@ export const RejectTicketResponse = zod
                                                         })
                                                         .describe('更新日時'),
                                                     })
-                                                    .describe('kintone連携'),
+                                                    .describe('Kintone連携'),
                                                   createdAt: zod.iso
                                                     .datetime({ offset: true })
                                                     .describe('作成日時'),
@@ -386169,17 +386169,17 @@ export const RejectTicketResponse = zod
                                                         kintoneFieldCode: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドコード',
                                                           ),
                                                         kintoneFieldName: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールド名',
                                                           ),
                                                         kintoneFieldType: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドタイプ',
                                                           ),
                                                         formField: zod
                                                           .object({
@@ -386403,7 +386403,7 @@ export const RejectTicketResponse = zod
                                                       'フィールドへのマッピング設定',
                                                     ),
                                                 })
-                                                .describe('kintone連携設定'),
+                                                .describe('Kintone連携設定'),
                                               zod.null(),
                                             ])
                                             .describe(
@@ -395282,17 +395282,17 @@ export const RejectTicketResponse = zod
                                                       name: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリ名',
+                                                          'Kintoneアプリ名',
                                                         ),
                                                       domain: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneドメイン',
+                                                          'Kintoneドメイン',
                                                         ),
                                                       appId: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリID',
+                                                          'KintoneアプリID',
                                                         ),
                                                       code: zod
                                                         .string()
@@ -395309,7 +395309,7 @@ export const RejectTicketResponse = zod
                                                         })
                                                         .describe('更新日時'),
                                                     })
-                                                    .describe('kintone連携'),
+                                                    .describe('Kintone連携'),
                                                   createdAt: zod.iso
                                                     .datetime({ offset: true })
                                                     .describe('作成日時'),
@@ -395330,17 +395330,17 @@ export const RejectTicketResponse = zod
                                                         kintoneFieldCode: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドコード',
                                                           ),
                                                         kintoneFieldName: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールド名',
                                                           ),
                                                         kintoneFieldType: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドタイプ',
                                                           ),
                                                         formField: zod
                                                           .object({
@@ -395564,7 +395564,7 @@ export const RejectTicketResponse = zod
                                                       'フィールドへのマッピング設定',
                                                     ),
                                                 })
-                                                .describe('kintone連携設定'),
+                                                .describe('Kintone連携設定'),
                                               zod.null(),
                                             ])
                                             .describe(
@@ -405185,19 +405185,19 @@ export const RejectTicketResponse = zod
                                                                         name: zod
                                                                           .string()
                                                                           .describe(
-                                                                            'kintoneアプリ名',
+                                                                            'Kintoneアプリ名',
                                                                           ),
                                                                         domain:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneドメイン',
+                                                                              'Kintoneドメイン',
                                                                             ),
                                                                         appId:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneアプリID',
+                                                                              'KintoneアプリID',
                                                                             ),
                                                                         code: zod
                                                                           .string()
@@ -405227,7 +405227,7 @@ export const RejectTicketResponse = zod
                                                                             ),
                                                                       })
                                                                       .describe(
-                                                                        'kintone連携',
+                                                                        'Kintone連携',
                                                                       ),
                                                                   createdAt:
                                                                     zod.iso
@@ -405268,19 +405268,19 @@ export const RejectTicketResponse = zod
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドコード',
                                                                               ),
                                                                           kintoneFieldName:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールド名',
                                                                               ),
                                                                           kintoneFieldType:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドタイプ',
                                                                               ),
                                                                           formField:
                                                                             zod
@@ -405546,7 +405546,7 @@ export const RejectTicketResponse = zod
                                                                     ),
                                                                 })
                                                                 .describe(
-                                                                  'kintone連携設定',
+                                                                  'Kintone連携設定',
                                                                 ),
                                                               zod.null(),
                                                             ])
@@ -417274,19 +417274,19 @@ export const RejectTicketResponse = zod
                                                                         name: zod
                                                                           .string()
                                                                           .describe(
-                                                                            'kintoneアプリ名',
+                                                                            'Kintoneアプリ名',
                                                                           ),
                                                                         domain:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneドメイン',
+                                                                              'Kintoneドメイン',
                                                                             ),
                                                                         appId:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneアプリID',
+                                                                              'KintoneアプリID',
                                                                             ),
                                                                         code: zod
                                                                           .string()
@@ -417316,7 +417316,7 @@ export const RejectTicketResponse = zod
                                                                             ),
                                                                       })
                                                                       .describe(
-                                                                        'kintone連携',
+                                                                        'Kintone連携',
                                                                       ),
                                                                   createdAt:
                                                                     zod.iso
@@ -417357,19 +417357,19 @@ export const RejectTicketResponse = zod
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドコード',
                                                                               ),
                                                                           kintoneFieldName:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールド名',
                                                                               ),
                                                                           kintoneFieldType:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドタイプ',
                                                                               ),
                                                                           formField:
                                                                             zod
@@ -417635,7 +417635,7 @@ export const RejectTicketResponse = zod
                                                                     ),
                                                                 })
                                                                 .describe(
-                                                                  'kintone連携設定',
+                                                                  'Kintone連携設定',
                                                                 ),
                                                               zod.null(),
                                                             ])
@@ -429103,17 +429103,17 @@ export const RejectTicketResponse = zod
                                                               name: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneアプリ名',
+                                                                  'Kintoneアプリ名',
                                                                 ),
                                                               domain: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneドメイン',
+                                                                  'Kintoneドメイン',
                                                                 ),
                                                               appId: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneアプリID',
+                                                                  'KintoneアプリID',
                                                                 ),
                                                               code: zod
                                                                 .string()
@@ -429137,7 +429137,7 @@ export const RejectTicketResponse = zod
                                                                 ),
                                                             })
                                                             .describe(
-                                                              'kintone連携',
+                                                              'Kintone連携',
                                                             ),
                                                           createdAt: zod.iso
                                                             .datetime({
@@ -429171,19 +429171,19 @@ export const RejectTicketResponse = zod
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールドコード',
                                                                     ),
                                                                 kintoneFieldName:
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールド名',
                                                                     ),
                                                                 kintoneFieldType:
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールドタイプ',
                                                                     ),
                                                                 formField: zod
                                                                   .object({
@@ -429432,7 +429432,7 @@ export const RejectTicketResponse = zod
                                                             ),
                                                         })
                                                         .describe(
-                                                          'kintone連携設定',
+                                                          'Kintone連携設定',
                                                         ),
                                                       zod.null(),
                                                     ])
@@ -443433,13 +443433,13 @@ export const DenyTicketResponse = zod
                                             id: zod.uuid().describe('UUID'),
                                             name: zod
                                               .string()
-                                              .describe('kintoneアプリ名'),
+                                              .describe('Kintoneアプリ名'),
                                             domain: zod
                                               .string()
-                                              .describe('kintoneドメイン'),
+                                              .describe('Kintoneドメイン'),
                                             appId: zod
                                               .string()
-                                              .describe('kintoneアプリID'),
+                                              .describe('KintoneアプリID'),
                                             code: zod
                                               .string()
                                               .nullable()
@@ -443451,7 +443451,7 @@ export const DenyTicketResponse = zod
                                               .datetime({ offset: true })
                                               .describe('更新日時'),
                                           })
-                                          .describe('kintone連携'),
+                                          .describe('Kintone連携'),
                                         createdAt: zod.iso
                                           .datetime({ offset: true })
                                           .describe('作成日時'),
@@ -443470,17 +443470,17 @@ export const DenyTicketResponse = zod
                                               kintoneFieldCode: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドコード',
                                                 ),
                                               kintoneFieldName: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールド名',
                                                 ),
                                               kintoneFieldType: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドタイプ',
                                                 ),
                                               formField: zod
                                                 .object({
@@ -443672,7 +443672,7 @@ export const DenyTicketResponse = zod
                                             'フィールドへのマッピング設定',
                                           ),
                                       })
-                                      .describe('kintone連携設定'),
+                                      .describe('Kintone連携設定'),
                                     zod.null(),
                                   ])
                                   .describe(
@@ -452684,17 +452684,17 @@ export const DenyTicketResponse = zod
                                                       name: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリ名',
+                                                          'Kintoneアプリ名',
                                                         ),
                                                       domain: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneドメイン',
+                                                          'Kintoneドメイン',
                                                         ),
                                                       appId: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリID',
+                                                          'KintoneアプリID',
                                                         ),
                                                       code: zod
                                                         .string()
@@ -452711,7 +452711,7 @@ export const DenyTicketResponse = zod
                                                         })
                                                         .describe('更新日時'),
                                                     })
-                                                    .describe('kintone連携'),
+                                                    .describe('Kintone連携'),
                                                   createdAt: zod.iso
                                                     .datetime({ offset: true })
                                                     .describe('作成日時'),
@@ -452732,17 +452732,17 @@ export const DenyTicketResponse = zod
                                                         kintoneFieldCode: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドコード',
                                                           ),
                                                         kintoneFieldName: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールド名',
                                                           ),
                                                         kintoneFieldType: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドタイプ',
                                                           ),
                                                         formField: zod
                                                           .object({
@@ -452966,7 +452966,7 @@ export const DenyTicketResponse = zod
                                                       'フィールドへのマッピング設定',
                                                     ),
                                                 })
-                                                .describe('kintone連携設定'),
+                                                .describe('Kintone連携設定'),
                                               zod.null(),
                                             ])
                                             .describe(
@@ -461845,17 +461845,17 @@ export const DenyTicketResponse = zod
                                                       name: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリ名',
+                                                          'Kintoneアプリ名',
                                                         ),
                                                       domain: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneドメイン',
+                                                          'Kintoneドメイン',
                                                         ),
                                                       appId: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリID',
+                                                          'KintoneアプリID',
                                                         ),
                                                       code: zod
                                                         .string()
@@ -461872,7 +461872,7 @@ export const DenyTicketResponse = zod
                                                         })
                                                         .describe('更新日時'),
                                                     })
-                                                    .describe('kintone連携'),
+                                                    .describe('Kintone連携'),
                                                   createdAt: zod.iso
                                                     .datetime({ offset: true })
                                                     .describe('作成日時'),
@@ -461893,17 +461893,17 @@ export const DenyTicketResponse = zod
                                                         kintoneFieldCode: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドコード',
                                                           ),
                                                         kintoneFieldName: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールド名',
                                                           ),
                                                         kintoneFieldType: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドタイプ',
                                                           ),
                                                         formField: zod
                                                           .object({
@@ -462127,7 +462127,7 @@ export const DenyTicketResponse = zod
                                                       'フィールドへのマッピング設定',
                                                     ),
                                                 })
-                                                .describe('kintone連携設定'),
+                                                .describe('Kintone連携設定'),
                                               zod.null(),
                                             ])
                                             .describe(
@@ -471748,19 +471748,19 @@ export const DenyTicketResponse = zod
                                                                         name: zod
                                                                           .string()
                                                                           .describe(
-                                                                            'kintoneアプリ名',
+                                                                            'Kintoneアプリ名',
                                                                           ),
                                                                         domain:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneドメイン',
+                                                                              'Kintoneドメイン',
                                                                             ),
                                                                         appId:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneアプリID',
+                                                                              'KintoneアプリID',
                                                                             ),
                                                                         code: zod
                                                                           .string()
@@ -471790,7 +471790,7 @@ export const DenyTicketResponse = zod
                                                                             ),
                                                                       })
                                                                       .describe(
-                                                                        'kintone連携',
+                                                                        'Kintone連携',
                                                                       ),
                                                                   createdAt:
                                                                     zod.iso
@@ -471831,19 +471831,19 @@ export const DenyTicketResponse = zod
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドコード',
                                                                               ),
                                                                           kintoneFieldName:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールド名',
                                                                               ),
                                                                           kintoneFieldType:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドタイプ',
                                                                               ),
                                                                           formField:
                                                                             zod
@@ -472109,7 +472109,7 @@ export const DenyTicketResponse = zod
                                                                     ),
                                                                 })
                                                                 .describe(
-                                                                  'kintone連携設定',
+                                                                  'Kintone連携設定',
                                                                 ),
                                                               zod.null(),
                                                             ])
@@ -483837,19 +483837,19 @@ export const DenyTicketResponse = zod
                                                                         name: zod
                                                                           .string()
                                                                           .describe(
-                                                                            'kintoneアプリ名',
+                                                                            'Kintoneアプリ名',
                                                                           ),
                                                                         domain:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneドメイン',
+                                                                              'Kintoneドメイン',
                                                                             ),
                                                                         appId:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneアプリID',
+                                                                              'KintoneアプリID',
                                                                             ),
                                                                         code: zod
                                                                           .string()
@@ -483879,7 +483879,7 @@ export const DenyTicketResponse = zod
                                                                             ),
                                                                       })
                                                                       .describe(
-                                                                        'kintone連携',
+                                                                        'Kintone連携',
                                                                       ),
                                                                   createdAt:
                                                                     zod.iso
@@ -483920,19 +483920,19 @@ export const DenyTicketResponse = zod
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドコード',
                                                                               ),
                                                                           kintoneFieldName:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールド名',
                                                                               ),
                                                                           kintoneFieldType:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドタイプ',
                                                                               ),
                                                                           formField:
                                                                             zod
@@ -484198,7 +484198,7 @@ export const DenyTicketResponse = zod
                                                                     ),
                                                                 })
                                                                 .describe(
-                                                                  'kintone連携設定',
+                                                                  'Kintone連携設定',
                                                                 ),
                                                               zod.null(),
                                                             ])
@@ -495666,17 +495666,17 @@ export const DenyTicketResponse = zod
                                                               name: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneアプリ名',
+                                                                  'Kintoneアプリ名',
                                                                 ),
                                                               domain: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneドメイン',
+                                                                  'Kintoneドメイン',
                                                                 ),
                                                               appId: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneアプリID',
+                                                                  'KintoneアプリID',
                                                                 ),
                                                               code: zod
                                                                 .string()
@@ -495700,7 +495700,7 @@ export const DenyTicketResponse = zod
                                                                 ),
                                                             })
                                                             .describe(
-                                                              'kintone連携',
+                                                              'Kintone連携',
                                                             ),
                                                           createdAt: zod.iso
                                                             .datetime({
@@ -495734,19 +495734,19 @@ export const DenyTicketResponse = zod
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールドコード',
                                                                     ),
                                                                 kintoneFieldName:
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールド名',
                                                                     ),
                                                                 kintoneFieldType:
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールドタイプ',
                                                                     ),
                                                                 formField: zod
                                                                   .object({
@@ -495995,7 +495995,7 @@ export const DenyTicketResponse = zod
                                                             ),
                                                         })
                                                         .describe(
-                                                          'kintone連携設定',
+                                                          'Kintone連携設定',
                                                         ),
                                                       zod.null(),
                                                     ])
@@ -509992,13 +509992,13 @@ export const WithdrawTicketResponse = zod
                                             id: zod.uuid().describe('UUID'),
                                             name: zod
                                               .string()
-                                              .describe('kintoneアプリ名'),
+                                              .describe('Kintoneアプリ名'),
                                             domain: zod
                                               .string()
-                                              .describe('kintoneドメイン'),
+                                              .describe('Kintoneドメイン'),
                                             appId: zod
                                               .string()
-                                              .describe('kintoneアプリID'),
+                                              .describe('KintoneアプリID'),
                                             code: zod
                                               .string()
                                               .nullable()
@@ -510010,7 +510010,7 @@ export const WithdrawTicketResponse = zod
                                               .datetime({ offset: true })
                                               .describe('更新日時'),
                                           })
-                                          .describe('kintone連携'),
+                                          .describe('Kintone連携'),
                                         createdAt: zod.iso
                                           .datetime({ offset: true })
                                           .describe('作成日時'),
@@ -510029,17 +510029,17 @@ export const WithdrawTicketResponse = zod
                                               kintoneFieldCode: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドコード',
                                                 ),
                                               kintoneFieldName: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールド名',
                                                 ),
                                               kintoneFieldType: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドタイプ',
                                                 ),
                                               formField: zod
                                                 .object({
@@ -510231,7 +510231,7 @@ export const WithdrawTicketResponse = zod
                                             'フィールドへのマッピング設定',
                                           ),
                                       })
-                                      .describe('kintone連携設定'),
+                                      .describe('Kintone連携設定'),
                                     zod.null(),
                                   ])
                                   .describe(
@@ -519249,17 +519249,17 @@ export const WithdrawTicketResponse = zod
                                                       name: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリ名',
+                                                          'Kintoneアプリ名',
                                                         ),
                                                       domain: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneドメイン',
+                                                          'Kintoneドメイン',
                                                         ),
                                                       appId: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリID',
+                                                          'KintoneアプリID',
                                                         ),
                                                       code: zod
                                                         .string()
@@ -519276,7 +519276,7 @@ export const WithdrawTicketResponse = zod
                                                         })
                                                         .describe('更新日時'),
                                                     })
-                                                    .describe('kintone連携'),
+                                                    .describe('Kintone連携'),
                                                   createdAt: zod.iso
                                                     .datetime({ offset: true })
                                                     .describe('作成日時'),
@@ -519297,17 +519297,17 @@ export const WithdrawTicketResponse = zod
                                                         kintoneFieldCode: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドコード',
                                                           ),
                                                         kintoneFieldName: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールド名',
                                                           ),
                                                         kintoneFieldType: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドタイプ',
                                                           ),
                                                         formField: zod
                                                           .object({
@@ -519531,7 +519531,7 @@ export const WithdrawTicketResponse = zod
                                                       'フィールドへのマッピング設定',
                                                     ),
                                                 })
-                                                .describe('kintone連携設定'),
+                                                .describe('Kintone連携設定'),
                                               zod.null(),
                                             ])
                                             .describe(
@@ -528410,17 +528410,17 @@ export const WithdrawTicketResponse = zod
                                                       name: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリ名',
+                                                          'Kintoneアプリ名',
                                                         ),
                                                       domain: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneドメイン',
+                                                          'Kintoneドメイン',
                                                         ),
                                                       appId: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリID',
+                                                          'KintoneアプリID',
                                                         ),
                                                       code: zod
                                                         .string()
@@ -528437,7 +528437,7 @@ export const WithdrawTicketResponse = zod
                                                         })
                                                         .describe('更新日時'),
                                                     })
-                                                    .describe('kintone連携'),
+                                                    .describe('Kintone連携'),
                                                   createdAt: zod.iso
                                                     .datetime({ offset: true })
                                                     .describe('作成日時'),
@@ -528458,17 +528458,17 @@ export const WithdrawTicketResponse = zod
                                                         kintoneFieldCode: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドコード',
                                                           ),
                                                         kintoneFieldName: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールド名',
                                                           ),
                                                         kintoneFieldType: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドタイプ',
                                                           ),
                                                         formField: zod
                                                           .object({
@@ -528692,7 +528692,7 @@ export const WithdrawTicketResponse = zod
                                                       'フィールドへのマッピング設定',
                                                     ),
                                                 })
-                                                .describe('kintone連携設定'),
+                                                .describe('Kintone連携設定'),
                                               zod.null(),
                                             ])
                                             .describe(
@@ -538313,19 +538313,19 @@ export const WithdrawTicketResponse = zod
                                                                         name: zod
                                                                           .string()
                                                                           .describe(
-                                                                            'kintoneアプリ名',
+                                                                            'Kintoneアプリ名',
                                                                           ),
                                                                         domain:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneドメイン',
+                                                                              'Kintoneドメイン',
                                                                             ),
                                                                         appId:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneアプリID',
+                                                                              'KintoneアプリID',
                                                                             ),
                                                                         code: zod
                                                                           .string()
@@ -538355,7 +538355,7 @@ export const WithdrawTicketResponse = zod
                                                                             ),
                                                                       })
                                                                       .describe(
-                                                                        'kintone連携',
+                                                                        'Kintone連携',
                                                                       ),
                                                                   createdAt:
                                                                     zod.iso
@@ -538396,19 +538396,19 @@ export const WithdrawTicketResponse = zod
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドコード',
                                                                               ),
                                                                           kintoneFieldName:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールド名',
                                                                               ),
                                                                           kintoneFieldType:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドタイプ',
                                                                               ),
                                                                           formField:
                                                                             zod
@@ -538674,7 +538674,7 @@ export const WithdrawTicketResponse = zod
                                                                     ),
                                                                 })
                                                                 .describe(
-                                                                  'kintone連携設定',
+                                                                  'Kintone連携設定',
                                                                 ),
                                                               zod.null(),
                                                             ])
@@ -550402,19 +550402,19 @@ export const WithdrawTicketResponse = zod
                                                                         name: zod
                                                                           .string()
                                                                           .describe(
-                                                                            'kintoneアプリ名',
+                                                                            'Kintoneアプリ名',
                                                                           ),
                                                                         domain:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneドメイン',
+                                                                              'Kintoneドメイン',
                                                                             ),
                                                                         appId:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneアプリID',
+                                                                              'KintoneアプリID',
                                                                             ),
                                                                         code: zod
                                                                           .string()
@@ -550444,7 +550444,7 @@ export const WithdrawTicketResponse = zod
                                                                             ),
                                                                       })
                                                                       .describe(
-                                                                        'kintone連携',
+                                                                        'Kintone連携',
                                                                       ),
                                                                   createdAt:
                                                                     zod.iso
@@ -550485,19 +550485,19 @@ export const WithdrawTicketResponse = zod
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドコード',
                                                                               ),
                                                                           kintoneFieldName:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールド名',
                                                                               ),
                                                                           kintoneFieldType:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドタイプ',
                                                                               ),
                                                                           formField:
                                                                             zod
@@ -550763,7 +550763,7 @@ export const WithdrawTicketResponse = zod
                                                                     ),
                                                                 })
                                                                 .describe(
-                                                                  'kintone連携設定',
+                                                                  'Kintone連携設定',
                                                                 ),
                                                               zod.null(),
                                                             ])
@@ -562243,17 +562243,17 @@ export const WithdrawTicketResponse = zod
                                                               name: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneアプリ名',
+                                                                  'Kintoneアプリ名',
                                                                 ),
                                                               domain: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneドメイン',
+                                                                  'Kintoneドメイン',
                                                                 ),
                                                               appId: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneアプリID',
+                                                                  'KintoneアプリID',
                                                                 ),
                                                               code: zod
                                                                 .string()
@@ -562277,7 +562277,7 @@ export const WithdrawTicketResponse = zod
                                                                 ),
                                                             })
                                                             .describe(
-                                                              'kintone連携',
+                                                              'Kintone連携',
                                                             ),
                                                           createdAt: zod.iso
                                                             .datetime({
@@ -562311,19 +562311,19 @@ export const WithdrawTicketResponse = zod
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールドコード',
                                                                     ),
                                                                 kintoneFieldName:
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールド名',
                                                                     ),
                                                                 kintoneFieldType:
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールドタイプ',
                                                                     ),
                                                                 formField: zod
                                                                   .object({
@@ -562572,7 +562572,7 @@ export const WithdrawTicketResponse = zod
                                                             ),
                                                         })
                                                         .describe(
-                                                          'kintone連携設定',
+                                                          'Kintone連携設定',
                                                         ),
                                                       zod.null(),
                                                     ])
@@ -576577,13 +576577,13 @@ export const ArchiveTicketResponse = zod
                                             id: zod.uuid().describe('UUID'),
                                             name: zod
                                               .string()
-                                              .describe('kintoneアプリ名'),
+                                              .describe('Kintoneアプリ名'),
                                             domain: zod
                                               .string()
-                                              .describe('kintoneドメイン'),
+                                              .describe('Kintoneドメイン'),
                                             appId: zod
                                               .string()
-                                              .describe('kintoneアプリID'),
+                                              .describe('KintoneアプリID'),
                                             code: zod
                                               .string()
                                               .nullable()
@@ -576595,7 +576595,7 @@ export const ArchiveTicketResponse = zod
                                               .datetime({ offset: true })
                                               .describe('更新日時'),
                                           })
-                                          .describe('kintone連携'),
+                                          .describe('Kintone連携'),
                                         createdAt: zod.iso
                                           .datetime({ offset: true })
                                           .describe('作成日時'),
@@ -576614,17 +576614,17 @@ export const ArchiveTicketResponse = zod
                                               kintoneFieldCode: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドコード',
                                                 ),
                                               kintoneFieldName: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールド名',
                                                 ),
                                               kintoneFieldType: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドタイプ',
                                                 ),
                                               formField: zod
                                                 .object({
@@ -576816,7 +576816,7 @@ export const ArchiveTicketResponse = zod
                                             'フィールドへのマッピング設定',
                                           ),
                                       })
-                                      .describe('kintone連携設定'),
+                                      .describe('Kintone連携設定'),
                                     zod.null(),
                                   ])
                                   .describe(
@@ -585832,17 +585832,17 @@ export const ArchiveTicketResponse = zod
                                                       name: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリ名',
+                                                          'Kintoneアプリ名',
                                                         ),
                                                       domain: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneドメイン',
+                                                          'Kintoneドメイン',
                                                         ),
                                                       appId: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリID',
+                                                          'KintoneアプリID',
                                                         ),
                                                       code: zod
                                                         .string()
@@ -585859,7 +585859,7 @@ export const ArchiveTicketResponse = zod
                                                         })
                                                         .describe('更新日時'),
                                                     })
-                                                    .describe('kintone連携'),
+                                                    .describe('Kintone連携'),
                                                   createdAt: zod.iso
                                                     .datetime({ offset: true })
                                                     .describe('作成日時'),
@@ -585880,17 +585880,17 @@ export const ArchiveTicketResponse = zod
                                                         kintoneFieldCode: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドコード',
                                                           ),
                                                         kintoneFieldName: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールド名',
                                                           ),
                                                         kintoneFieldType: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドタイプ',
                                                           ),
                                                         formField: zod
                                                           .object({
@@ -586114,7 +586114,7 @@ export const ArchiveTicketResponse = zod
                                                       'フィールドへのマッピング設定',
                                                     ),
                                                 })
-                                                .describe('kintone連携設定'),
+                                                .describe('Kintone連携設定'),
                                               zod.null(),
                                             ])
                                             .describe(
@@ -594993,17 +594993,17 @@ export const ArchiveTicketResponse = zod
                                                       name: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリ名',
+                                                          'Kintoneアプリ名',
                                                         ),
                                                       domain: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneドメイン',
+                                                          'Kintoneドメイン',
                                                         ),
                                                       appId: zod
                                                         .string()
                                                         .describe(
-                                                          'kintoneアプリID',
+                                                          'KintoneアプリID',
                                                         ),
                                                       code: zod
                                                         .string()
@@ -595020,7 +595020,7 @@ export const ArchiveTicketResponse = zod
                                                         })
                                                         .describe('更新日時'),
                                                     })
-                                                    .describe('kintone連携'),
+                                                    .describe('Kintone連携'),
                                                   createdAt: zod.iso
                                                     .datetime({ offset: true })
                                                     .describe('作成日時'),
@@ -595041,17 +595041,17 @@ export const ArchiveTicketResponse = zod
                                                         kintoneFieldCode: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドコード',
                                                           ),
                                                         kintoneFieldName: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールド名',
                                                           ),
                                                         kintoneFieldType: zod
                                                           .string()
                                                           .describe(
-                                                            'kintoneフィールドコード',
+                                                            'Kintoneフィールドタイプ',
                                                           ),
                                                         formField: zod
                                                           .object({
@@ -595275,7 +595275,7 @@ export const ArchiveTicketResponse = zod
                                                       'フィールドへのマッピング設定',
                                                     ),
                                                 })
-                                                .describe('kintone連携設定'),
+                                                .describe('Kintone連携設定'),
                                               zod.null(),
                                             ])
                                             .describe(
@@ -604896,19 +604896,19 @@ export const ArchiveTicketResponse = zod
                                                                         name: zod
                                                                           .string()
                                                                           .describe(
-                                                                            'kintoneアプリ名',
+                                                                            'Kintoneアプリ名',
                                                                           ),
                                                                         domain:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneドメイン',
+                                                                              'Kintoneドメイン',
                                                                             ),
                                                                         appId:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneアプリID',
+                                                                              'KintoneアプリID',
                                                                             ),
                                                                         code: zod
                                                                           .string()
@@ -604938,7 +604938,7 @@ export const ArchiveTicketResponse = zod
                                                                             ),
                                                                       })
                                                                       .describe(
-                                                                        'kintone連携',
+                                                                        'Kintone連携',
                                                                       ),
                                                                   createdAt:
                                                                     zod.iso
@@ -604979,19 +604979,19 @@ export const ArchiveTicketResponse = zod
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドコード',
                                                                               ),
                                                                           kintoneFieldName:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールド名',
                                                                               ),
                                                                           kintoneFieldType:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドタイプ',
                                                                               ),
                                                                           formField:
                                                                             zod
@@ -605257,7 +605257,7 @@ export const ArchiveTicketResponse = zod
                                                                     ),
                                                                 })
                                                                 .describe(
-                                                                  'kintone連携設定',
+                                                                  'Kintone連携設定',
                                                                 ),
                                                               zod.null(),
                                                             ])
@@ -616985,19 +616985,19 @@ export const ArchiveTicketResponse = zod
                                                                         name: zod
                                                                           .string()
                                                                           .describe(
-                                                                            'kintoneアプリ名',
+                                                                            'Kintoneアプリ名',
                                                                           ),
                                                                         domain:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneドメイン',
+                                                                              'Kintoneドメイン',
                                                                             ),
                                                                         appId:
                                                                           zod
                                                                             .string()
                                                                             .describe(
-                                                                              'kintoneアプリID',
+                                                                              'KintoneアプリID',
                                                                             ),
                                                                         code: zod
                                                                           .string()
@@ -617027,7 +617027,7 @@ export const ArchiveTicketResponse = zod
                                                                             ),
                                                                       })
                                                                       .describe(
-                                                                        'kintone連携',
+                                                                        'Kintone連携',
                                                                       ),
                                                                   createdAt:
                                                                     zod.iso
@@ -617068,19 +617068,19 @@ export const ArchiveTicketResponse = zod
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドコード',
                                                                               ),
                                                                           kintoneFieldName:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールド名',
                                                                               ),
                                                                           kintoneFieldType:
                                                                             zod
                                                                               .string()
                                                                               .describe(
-                                                                                'kintoneフィールドコード',
+                                                                                'Kintoneフィールドタイプ',
                                                                               ),
                                                                           formField:
                                                                             zod
@@ -617346,7 +617346,7 @@ export const ArchiveTicketResponse = zod
                                                                     ),
                                                                 })
                                                                 .describe(
-                                                                  'kintone連携設定',
+                                                                  'Kintone連携設定',
                                                                 ),
                                                               zod.null(),
                                                             ])
@@ -628818,17 +628818,17 @@ export const ArchiveTicketResponse = zod
                                                               name: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneアプリ名',
+                                                                  'Kintoneアプリ名',
                                                                 ),
                                                               domain: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneドメイン',
+                                                                  'Kintoneドメイン',
                                                                 ),
                                                               appId: zod
                                                                 .string()
                                                                 .describe(
-                                                                  'kintoneアプリID',
+                                                                  'KintoneアプリID',
                                                                 ),
                                                               code: zod
                                                                 .string()
@@ -628852,7 +628852,7 @@ export const ArchiveTicketResponse = zod
                                                                 ),
                                                             })
                                                             .describe(
-                                                              'kintone連携',
+                                                              'Kintone連携',
                                                             ),
                                                           createdAt: zod.iso
                                                             .datetime({
@@ -628886,19 +628886,19 @@ export const ArchiveTicketResponse = zod
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールドコード',
                                                                     ),
                                                                 kintoneFieldName:
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールド名',
                                                                     ),
                                                                 kintoneFieldType:
                                                                   zod
                                                                     .string()
                                                                     .describe(
-                                                                      'kintoneフィールドコード',
+                                                                      'Kintoneフィールドタイプ',
                                                                     ),
                                                                 formField: zod
                                                                   .object({
@@ -629147,7 +629147,7 @@ export const ArchiveTicketResponse = zod
                                                             ),
                                                         })
                                                         .describe(
-                                                          'kintone連携設定',
+                                                          'Kintone連携設定',
                                                         ),
                                                       zod.null(),
                                                     ])
@@ -639872,13 +639872,13 @@ export const ListTicketLinksResponseItem = zod
                                             id: zod.uuid().describe('UUID'),
                                             name: zod
                                               .string()
-                                              .describe('kintoneアプリ名'),
+                                              .describe('Kintoneアプリ名'),
                                             domain: zod
                                               .string()
-                                              .describe('kintoneドメイン'),
+                                              .describe('Kintoneドメイン'),
                                             appId: zod
                                               .string()
-                                              .describe('kintoneアプリID'),
+                                              .describe('KintoneアプリID'),
                                             code: zod
                                               .string()
                                               .nullable()
@@ -639890,7 +639890,7 @@ export const ListTicketLinksResponseItem = zod
                                               .datetime({ offset: true })
                                               .describe('更新日時'),
                                           })
-                                          .describe('kintone連携'),
+                                          .describe('Kintone連携'),
                                         createdAt: zod.iso
                                           .datetime({ offset: true })
                                           .describe('作成日時'),
@@ -639909,17 +639909,17 @@ export const ListTicketLinksResponseItem = zod
                                               kintoneFieldCode: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドコード',
                                                 ),
                                               kintoneFieldName: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールド名',
                                                 ),
                                               kintoneFieldType: zod
                                                 .string()
                                                 .describe(
-                                                  'kintoneフィールドコード',
+                                                  'Kintoneフィールドタイプ',
                                                 ),
                                               formField: zod
                                                 .object({
@@ -640111,7 +640111,7 @@ export const ListTicketLinksResponseItem = zod
                                             'フィールドへのマッピング設定',
                                           ),
                                       })
-                                      .describe('kintone連携設定'),
+                                      .describe('Kintone連携設定'),
                                     zod.null(),
                                   ])
                                   .describe(
