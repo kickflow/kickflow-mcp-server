@@ -52,7 +52,7 @@
     "@types/node": "26.6.12",
     "axios-mock-adapter": "2.1.0",
     "orval": "8.52.0",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "7.0.2",
     "yaml": "2.9.1",
     "vite-plus": "1.11.0"
