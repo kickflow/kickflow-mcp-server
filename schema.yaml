@@ -7378,7 +7378,7 @@ components:
           type: array
           items:
             type: string
-          description: 役職コードの配列
+          description: 役職コードの配列（省略した場合、または空の配列の場合は、デフォルトの役職）
         leader:
           type: boolean
           description: '上長フラグ（デフォルト: false）'

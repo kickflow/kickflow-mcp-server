@@ -1070,7 +1070,7 @@ export type FolderDetail = Folder & {
 export interface InviteMembershipBody {
   /** 所属先チームのコード */
   teamCode: string
-  /** 役職コードの配列 */
+  /** 役職コードの配列（省略した場合、または空の配列の場合は、デフォルトの役職） */
   gradeCodes?: string[]
   /** 上長フラグ（デフォルト: false） */
   leader?: boolean

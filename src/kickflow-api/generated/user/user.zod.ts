@@ -331,7 +331,9 @@ export const CreateUserBody = zod.object({
           gradeCodes: zod
             .array(zod.string())
             .optional()
-            .describe('役職コードの配列'),
+            .describe(
+              '役職コードの配列（省略した場合、または空の配列の場合は、デフォルトの役職）',
+            ),
           leader: zod
             .boolean()
             .optional()
